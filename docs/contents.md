@@ -41,4 +41,6 @@
 
 [研究资料与参与项目](/04-research/)
 
+[思想阅读库：四本书与马基雅维利时刻（交互式附录）](https://lmkljh.github.io/AI-Era-Guide/reading-library/index.html)
+
 [AGI 风险与个人预案](/03-action/risk)
