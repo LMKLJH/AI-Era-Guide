@@ -63,4 +63,6 @@ AI 的发展正在冲击我们熟悉的判断。过去，我相信通过努力�
 - [4.5 情绪价值、精神力量与人际关系](https://lmkljh.github.io/AI-Era-Guide/03-action/relationships)
 - [4.6 个人行动与长期规划](https://lmkljh.github.io/AI-Era-Guide/03-action/planning)
 
+[思想阅读库（交互式附录）](https://lmkljh.github.io/AI-Era-Guide/reading-library/index.html)：四本书的核心思想提炼、马基雅维利文章原文与解读、交互式思维导图。
+
 [研究资料与附录](https://lmkljh.github.io/AI-Era-Guide/04-research/)
