@@ -172,6 +172,10 @@ export default defineConfig({
             "link": "/04-research/"
           },
           {
+            "text": "思想阅读库（交互式附录）",
+            "link": "https://lmkljh.github.io/AI-Era-Guide/reading-library/index.html"
+          },
+          {
             "text": "熊辉报告：战略思考",
             "link": "/04-research/xiong-hui-report"
           },
