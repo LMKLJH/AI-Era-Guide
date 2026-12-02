@@ -117,6 +117,10 @@ export default defineConfig({
             "link": "/02-society/education"
           },
           {
+            "text": "专题：科研与教育制度的未来推演",
+            "link": "https://lmkljh.github.io/AI-Era-Guide/research-education-futures/index.html"
+          },
+          {
             "text": "3.4 社会制度、权力与财富分配",
             "link": "/02-society/distribution"
           },

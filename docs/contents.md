@@ -22,6 +22,7 @@
 - [3.1 人性需求、价值与稀缺性](/02-society/value)
 - [3.2 AI 重塑生产力与生产关系](/02-society/production)
 - [3.3 教育、科研与学术体系变革](/02-society/education)
+  - [专题：科研与教育制度的未来推演（图解）](https://lmkljh.github.io/AI-Era-Guide/research-education-futures/index.html)
 - [3.4 社会制度、权力与财富分配](/02-society/distribution)
 - [3.5 各行各业岗位变迁案例](/02-society/jobs)
 - [3.6 人类社会的意义危机](/02-society/meaning)
