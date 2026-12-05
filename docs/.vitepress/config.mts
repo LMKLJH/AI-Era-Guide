@@ -10,6 +10,10 @@ export default defineConfig({
     siteTitle: 'AI时代指南',
     nav: [
       {
+        "text": "问题库",
+        "link": "/questions/"
+      },
+      {
         "text": "参与讨论",
         "link": "/participate"
       },
@@ -39,6 +43,15 @@ export default defineConfig({
       }
     ],
     sidebar: [
+      {
+        "text": "开放研究问题",
+        "items": [
+          {
+            "text": "AI时代的问题库",
+            "link": "/questions/"
+          }
+        ]
+      },
       {
         "text": "阅读入口",
         "items": [
