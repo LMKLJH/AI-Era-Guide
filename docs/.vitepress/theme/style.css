@@ -44,3 +44,26 @@
   .VPHome .VPHero .tagline { font-size: 17px; }
   .vp-doc .section-banner { min-height: 230px; padding: 22px; background-position: center; }
 }
+
+:root { --vp-c-brand-1: #11665e; --vp-c-brand-2: #147369; --vp-c-brand-3: #135e59; --vp-c-brand-soft: rgba(25,143,128,.10); }
+.dark { --vp-c-brand-1: #75dfc7; --vp-c-brand-2: #98edd7; --vp-c-brand-3: #166b61; --vp-c-brand-soft: rgba(67,190,176,.13); }
+.vp-doc p,.vp-doc li {line-height:1.95}
+.vp-doc h1,.vp-doc h2,.vp-doc h3 {text-wrap:pretty;line-height:1.48}
+.vp-doc .guide-question {border-left:3px solid var(--vp-c-brand-1);background:var(--vp-c-brand-soft);padding:15px 20px;font-size:1.12em;font-weight:600;line-height:1.65;margin:26px 0}
+.vp-doc .front-reading {max-width:940px;margin:36px auto}
+.vp-doc .research-q {padding:16px 0;border-bottom:1px solid var(--vp-c-divider);scroll-margin-top:110px}
+.vp-doc .research-q p {margin:3px 0}
+.vp-doc .research-q p+p {font-size:14px}
+.vp-doc .research-q:target {background:var(--vp-c-brand-soft);padding:16px}
+.vp-doc .filterbox {display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:13px 16px;background:var(--vp-c-bg-soft);border-radius:10px}
+.vp-doc .filterbox input {border-bottom:1px solid var(--vp-c-brand-1);padding:6px;flex:1;min-width:130px;max-width:100%}
+.vp-doc .filterbox button,.vp-doc .filterbox span {font-size:14px;color:var(--vp-c-brand-1)}
+.vp-doc .filterbox :focus-visible {outline:2px solid var(--vp-c-brand-1)}
+.vp-doc .research-q[hidden] {display:none}
+.vp-doc img[src*="/guide/"] {max-width:100%;height:auto;border-radius:12px}
+@media(max-width:680px){.vp-doc td,.vp-doc th {min-width:108px}.vp-doc h1 {font-size:25px}.vp-doc h2 {font-size:21px}}
+.vp-doc .filterbox.filtering ~ .question-list > :not(.research-q) {display:none}
+.vp-doc .experiment {background:var(--vp-c-bg-soft);padding:18px 22px;border-radius:12px;margin:24px 0}
+.vp-doc .experiment p:first-child {margin-top:0}
+.vp-doc .experiment button {padding:7px 11px;margin:3px 7px 3px 0;color:var(--vp-c-brand-1);background:var(--vp-c-brand-soft);border-radius:7px;font-size:14px;font-weight:600}
+.vp-doc .experiment :focus-visible {outline:2px solid var(--vp-c-brand-1);outline-offset:2px}

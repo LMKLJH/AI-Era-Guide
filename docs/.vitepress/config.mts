@@ -3,207 +3,322 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   lang: 'zh-CN',
   title: 'AI时代指南',
-  description: '在智能变革中理解世界、建立秩序、寻找行动方向。',
+  description: '从智能生产到社会秩序，再回到每个人今天的选择。',
   base: '/AI-Era-Guide/',
   lastUpdated: true,
   themeConfig: {
     siteTitle: 'AI时代指南',
     nav: [
+  {
+    "text": "目录",
+    "link": "/contents"
+  },
+  {
+    "text": "选读",
+    "link": "/paths"
+  },
+  {
+    "text": "四部分",
+    "items": [
+      {
+        "text": "底层原理 · AI 科学",
+        "link": "/01-ai/"
+      },
+      {
+        "text": "落地实践 · AI 应用",
+        "link": "/tools/"
+      },
+      {
+        "text": "社会推演 · 时代变革",
+        "link": "/02-society/"
+      },
+      {
+        "text": "个体应对 · 生存指南",
+        "link": "/03-action/"
+      }
+    ]
+  },
+  {
+    "text": "资料库",
+    "items": [
+      {
+        "text": "资料库导览",
+        "link": "/library/"
+      },
       {
         "text": "问题库",
         "link": "/questions/"
       },
       {
-        "text": "参与讨论",
-        "link": "/participate"
+        "text": "思想阅读库",
+        "link": "/library/reading"
       },
       {
-        "text": "目录",
+        "text": "文章库",
+        "link": "/library/essays"
+      },
+      {
+        "text": "案例与原始资料库",
+        "link": "/04-research/"
+      },
+      {
+        "text": "预测与研究日志",
+        "link": "/library/log"
+      }
+    ]
+  },
+  {
+    "text": "参与",
+    "link": "/participate"
+  }
+],
+    sidebar: [
+  {
+    "text": "从这里开始",
+    "items": [
+      {
+        "text": "前言",
+        "link": "/preface"
+      },
+      {
+        "text": "全书目录",
         "link": "/contents"
       },
       {
-        "text": "认识 AI",
+        "text": "按问题选路线",
+        "link": "/paths"
+      }
+    ]
+  },
+  {
+    "text": "01　认识 AI",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "分篇导读",
         "link": "/01-ai/"
       },
       {
-        "text": "AI 工具与应用",
+        "text": "1.1 智能的本质与实现原理",
+        "link": "/01-ai/intelligence"
+      },
+      {
+        "text": "1.2 AI 发展的动力与制约因素",
+        "link": "/01-ai/development"
+      },
+      {
+        "text": "1.3 AI 的认知能力与局限性",
+        "link": "/01-ai/reasoning"
+      },
+      {
+        "text": "1.4 AI 的技术演化与未来形态",
+        "link": "/01-ai/embodied"
+      },
+      {
+        "text": "1.5 意识、情感与智能生命",
+        "link": "/01-ai/consciousness"
+      },
+      {
+        "text": "1.6 AI 安全、目标对齐与可控性",
+        "link": "/01-ai/alignment"
+      },
+      {
+        "text": "1.7 AI 发展的趋势与预测",
+        "link": "/01-ai/forecast"
+      }
+    ]
+  },
+  {
+    "text": "02　使用 AI",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "分篇导读",
         "link": "/tools/"
       },
       {
-        "text": "社会变革",
+        "text": "2.1 AI 工具与能力评估",
+        "link": "/tools/agents"
+      },
+      {
+        "text": "2.2 人机协作与任务组织",
+        "link": "/tools/collaboration"
+      },
+      {
+        "text": "2.3 结果验证与质量控制",
+        "link": "/tools/verification"
+      },
+      {
+        "text": "2.4 工作流与自动化生产",
+        "link": "/tools/workflow"
+      },
+      {
+        "text": "2.5 AI 驱动的学习与科学研究",
+        "link": "/tools/math-science"
+      },
+      {
+        "text": "2.6 AI 驱动的行业实践",
+        "link": "/tools/industries"
+      },
+      {
+        "text": "2.7 超级个体与商业模式",
+        "link": "/tools/personal-ip"
+      }
+    ]
+  },
+  {
+    "text": "03　社会变革",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "分篇导读",
         "link": "/02-society/"
       },
       {
-        "text": "个体应对",
+        "text": "3.1 人性、需求与资源稀缺性",
+        "link": "/02-society/value"
+      },
+      {
+        "text": "3.2 人类文明的底层结构与演化规律",
+        "link": "/02-society/civilization"
+      },
+      {
+        "text": "3.3 智能工业化与生产力革命",
+        "link": "/02-society/production"
+      },
+      {
+        "text": "3.4 生产关系与社会组织重构",
+        "link": "/02-society/organization"
+      },
+      {
+        "text": "3.5 劳动、职业与人才体系变革",
+        "link": "/02-society/jobs"
+      },
+      {
+        "text": "3.6 教育、科研与学术体系变革",
+        "link": "/02-society/education"
+      },
+      {
+        "text": "3.7 经济循环与财富分配",
+        "link": "/02-society/distribution"
+      },
+      {
+        "text": "3.8 政治制度、权力与社会治理",
+        "link": "/02-society/governance"
+      },
+      {
+        "text": "3.9 竞争演化与人类的被迫进化",
+        "link": "/02-society/competition"
+      },
+      {
+        "text": "3.10 社会叙事与价值体系重构",
+        "link": "/02-society/stories"
+      },
+      {
+        "text": "3.11 人类的意义危机与主体性",
+        "link": "/02-society/meaning"
+      },
+      {
+        "text": "3.12 未来社会形态与文明演化",
+        "link": "/02-society/futures"
+      }
+    ]
+  },
+  {
+    "text": "04　个体应对",
+    "collapsed": true,
+    "items": [
+      {
+        "text": "分篇导读",
         "link": "/03-action/"
       },
       {
-        "text": "研究资料与附录",
+        "text": "4.1 思想解放与认知重建",
+        "link": "/03-action/principles"
+      },
+      {
+        "text": "4.2 人性、自我认识与人生目标",
+        "link": "/03-action/self"
+      },
+      {
+        "text": "4.3 个人战略与竞争位置",
+        "link": "/03-action/strategy"
+      },
+      {
+        "text": "4.4 学习、能力建设与个人进化",
+        "link": "/03-action/learning"
+      },
+      {
+        "text": "4.5 职业选择与事业发展",
+        "link": "/03-action/career"
+      },
+      {
+        "text": "4.6 财富积累与资源配置",
+        "link": "/03-action/wealth"
+      },
+      {
+        "text": "4.7 表达、影响力与组织能力",
+        "link": "/03-action/leadership"
+      },
+      {
+        "text": "4.8 人际关系与情感需求",
+        "link": "/03-action/relationships"
+      },
+      {
+        "text": "4.9 精神力量与内心秩序",
+        "link": "/03-action/resilience"
+      },
+      {
+        "text": "4.10 风险管理与生存预案",
+        "link": "/03-action/risk"
+      },
+      {
+        "text": "4.11 行动规划与实践反馈",
+        "link": "/03-action/planning"
+      }
+    ]
+  },
+  {
+    "text": "资料与讨论",
+    "items": [
+      {
+        "text": "资料库导览",
+        "link": "/library/"
+      },
+      {
+        "text": "问题库",
+        "link": "/questions/"
+      },
+      {
+        "text": "思想阅读库",
+        "link": "/library/reading"
+      },
+      {
+        "text": "文章库",
+        "link": "/library/essays"
+      },
+      {
+        "text": "案例与原始资料库",
         "link": "/04-research/"
+      },
+      {
+        "text": "预测与研究日志",
+        "link": "/library/log"
+      },
+      {
+        "text": "参与讨论",
+        "link": "/participate"
       }
-    ],
-    sidebar: [
-      {
-        "text": "开放研究问题",
-        "items": [
-          {
-            "text": "AI时代的问题库",
-            "link": "/questions/"
-          }
-        ]
-      },
-      {
-        "text": "阅读入口",
-        "items": [
-          {
-            "text": "完整目录",
-            "link": "/contents"
-          },
-          {
-            "text": "前言·AI时代的认知与行动原则",
-            "link": "/preface"
-          }
-        ]
-      },
-      {
-        "text": "第 1 部分 底层原理·AI科学",
-        "collapsed": false,
-        "items": [
-          {
-            "text": "1.1 AI 的数学原理与智能本质",
-            "link": "/01-ai/intelligence"
-          },
-          {
-            "text": "1.2 AI 发展的动力、瓶颈与影响",
-            "link": "/01-ai/development"
-          },
-          {
-            "text": "1.3 世界模型、具身智能与机器人",
-            "link": "/01-ai/embodied"
-          },
-          {
-            "text": "1.4 AI 能力边界与未来预测",
-            "link": "/01-ai/forecast"
-          },
-          {
-            "text": "1.5 AI 意识、安全与目标对齐",
-            "link": "/01-ai/alignment"
-          }
-        ]
-      },
-      {
-        "text": "第 2 部分 落地实践·AI应用",
-        "collapsed": false,
-        "items": [
-          {
-            "text": "2.1 AI 工具、Codex 与智能体",
-            "link": "/tools/agents"
-          },
-          {
-            "text": "2.2 AI 与数学、科学研究",
-            "link": "/tools/math-science"
-          },
-          {
-            "text": "2.3 AI 在各行业的应用",
-            "link": "/tools/industries"
-          },
-          {
-            "text": "2.4 AI+个人 IP",
-            "link": "/tools/personal-ip"
-          }
-        ]
-      },
-      {
-        "text": "第 3 部分 社会推演·时代变革",
-        "collapsed": false,
-        "items": [
-          {
-            "text": "3.1 人性需求、价值与稀缺性",
-            "link": "/02-society/value"
-          },
-          {
-            "text": "3.2 AI 重塑生产力与生产关系",
-            "link": "/02-society/production"
-          },
-          {
-            "text": "3.3 教育、科研与学术体系变革",
-            "link": "/02-society/education"
-          },
-          {
-            "text": "专题：科研与教育制度的未来推演",
-            "link": "https://lmkljh.github.io/AI-Era-Guide/research-education-futures/index.html"
-          },
-          {
-            "text": "3.4 社会制度、权力与财富分配",
-            "link": "/02-society/distribution"
-          },
-          {
-            "text": "3.5 各行各业岗位变迁案例",
-            "link": "/02-society/jobs"
-          },
-          {
-            "text": "3.6 人类社会的意义危机",
-            "link": "/02-society/meaning"
-          },
-          {
-            "text": "3.7 智能组织：AI 如何驱动组织进化",
-            "link": "/02-society/organization"
-          }
-        ]
-      },
-      {
-        "text": "第 4 部分 个体应对·生存指南",
-        "collapsed": false,
-        "items": [
-          {
-            "text": "4.1 思想纲领",
-            "link": "/03-action/#principles"
-          },
-          {
-            "text": "4.2 职业选择与科研人的未来",
-            "link": "/03-action/career"
-          },
-          {
-            "text": "4.3 个人财富与风险管理",
-            "link": "/03-action/wealth"
-          },
-          {
-            "text": "4.4 领导力、影响力与社群",
-            "link": "/03-action/leadership"
-          },
-          {
-            "text": "4.5 情绪价值、精神力量与人际关系",
-            "link": "/03-action/relationships"
-          },
-          {
-            "text": "4.6 个人行动与长期规划",
-            "link": "/03-action/planning"
-          }
-        ]
-      },
-      {
-        "text": "研究资料与附录",
-        "items": [
-          {
-            "text": "研究资料与参与项目",
-            "link": "/04-research/"
-          },
-          {
-            "text": "思想阅读库（交互式附录）",
-            "link": "https://lmkljh.github.io/AI-Era-Guide/reading-library/index.html"
-          },
-          {
-            "text": "熊辉报告：战略思考",
-            "link": "/04-research/xiong-hui-report"
-          },
-          {
-            "text": "AGI 风险与个人预案",
-            "link": "/03-action/risk"
-          }
-        ]
-      }
-    ],
-    search: { provider: 'local' },
-    footer: { message: '个人发起的开放研究项目 · 欢迎理性讨论与贡献', copyright: 'AI时代指南' }
+    ]
+  }
+],
+    search: { provider: 'local', options: { translations: { button: { buttonText: '搜索', buttonAriaLabel: '搜索全站' } } } },
+    outline: { label: '本页目录', level: [2,3] },
+    docFooter: { prev: '上一页', next: '下一页' },
+    lastUpdated: { text: '修订时间' },
+    sidebarMenuLabel: '目录',
+    returnToTopLabel: '返回顶部',
+    darkModeSwitchLabel: '外观',
+    footer: { message: '一个由个人发起的开放研究项目 · 欢迎提供反例与实践记录', copyright: 'AI时代指南' }
   }
 })

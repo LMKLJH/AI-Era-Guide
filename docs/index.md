@@ -2,50 +2,45 @@
 layout: home
 hero:
   name: AI时代指南
-  text: 在智能变革的混乱中构建秩序、寻找行动方向。
-  tagline: 一个持续迭代的开放研究项目。理解 AI 的发展，推演社会变化，并探索个人与群体的行动策略。
+  text: 当智能不再稀缺，我们靠什么立足？
+  tagline: 从一篇数学证明、一份工作和一笔收入出发，理解时代的变化，重建外部世界和内心的秩序。
   actions:
     - theme: brand
-      text: 阅读思想纲领
-      link: /03-action/#principles
+      text: 从前言读起
+      link: /preface
     - theme: alt
-      text: 参与项目
-      link: /04-research/
+      text: 找到我的问题
+      link: /paths
+    - theme: alt
+      text: 全书目录
+      link: /contents
 features:
-  - title: 底层原理·AI科学
-    details: 从智能原理、发展动力、算力与算法，到能力边界和安全问题。
+  - title: "01　认识 AI"
+    details: 从预测词元到自主行动。判断一次惊艳的结果究竟证明了什么。
     link: /01-ai/
-  - title: 落地实践·AI应用
-    details: 学习和评测模型、智能体与工作流，通过数学、科研、编程等真实项目积累实践经验。
+  - title: "02　使用 AI"
+    details: 拿一项真实任务，走过选工具、拆问题、验结果和交付的全过程。
     link: /tools/
-  - title: 社会推演·时代变革
-    details: 研究智能如何影响生产力、生产关系、教育科研、职业与制度。
+  - title: "03　社会变革"
+    details: 追踪一张文凭、一份工资和一个社会共识，看看谁能改变规则。
     link: /02-society/
-  - title: 个体应对·生存指南
-    details: 从人性需求、稀缺性和真实价值出发，探索职业、组织、财富与风险策略。
+  - title: "04　个体应对"
+    details: 把前途、收入和被需要的愿望分开，安排一次有退路的尝试。
     link: /03-action/
-  - title: 研究资料与附录
-    details: 汇集论文、专家报告、预测日志与圆桌讨论材料，保留来源和修订记录。
-    link: /04-research/
 ---
 
-## 阅读目录
+<div class="front-reading">
 
-[按 PDF 原目录阅读：前言与四部分、21 个章节](/contents)
+## 先从一件身边事读起
 
-## 项目宗旨
+[还要不要读博士？](/paths#phd)　[客户为什么愿意付钱？](/paths#business)　[机器生产，谁来消费？](/paths#income)
 
-AI 的发展正在冲击我们熟悉的判断。我们希望把这些变化放进一个可以持续讨论、验证和修订的框架中。
+[怎样看待 AI 的创造力？](/paths#mind)　[失去优势之后怎么办？](/paths#identity)　[谁在决定未来？](/paths#power)
 
-本项目不预设唯一未来。我们区分事实、专家观点、推演与预测，记录判断依据，欢迎补充证据、提出反例和修正结论。
+## 这个项目怎样修正自己
 
-## 核心研究链条
+在[问题库](/questions/)选一个问题，到[思想阅读库](/library/reading)找解释，再用[文章库](/library/essays)和[案例资料](/04-research/)里的具体材料检验它。看法有变化，在[预测与研究日志](/library/log)保留原因。
 
-**智能发展 → 生产力变化 → 生产关系调整 → 教育与制度变革 → 个体行动**
+[我有一个反例，想参与讨论 →](/participate)
 
-## 参与原则
-
-- 观点尽量提供来源和推理过程；
-- 尊重分歧，不把预测写成事实；
-- 允许纠错，保留重要版本；
-- 将焦虑转化为可验证的问题和实际行动。
+</div>
