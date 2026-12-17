@@ -34,6 +34,8 @@ comments: false
 
 ## [3.7 经济循环与财富分配](/02-society/distribution)
 
+[工时过渡理论 · 以工时过渡代替裁员过渡](https://lmkljh.github.io/AI-Era-Guide/guide-texts/worktime.html)
+
 [经济循环与制度转型 · 原问题集](/04-research/distribution-questions)
 
 ## [3.8 政治制度、权力与社会治理](/02-society/governance)

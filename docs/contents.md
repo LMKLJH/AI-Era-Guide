@@ -26,6 +26,7 @@
 - [3.5 劳动、职业与人才体系变革](/02-society/jobs)
 - [3.6 教育、科研与学术体系变革](/02-society/education)
 - [3.7 经济循环与财富分配](/02-society/distribution)
+  - [工时过渡理论 · 以工时过渡代替裁员过渡](https://lmkljh.github.io/AI-Era-Guide/guide-texts/worktime.html)
 - [3.8 政治制度、权力与社会治理](/02-society/governance)
 - [3.9 竞争演化与人类的被迫进化](/02-society/competition)
 - [3.10 社会叙事与价值体系重构](/02-society/stories)

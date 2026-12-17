@@ -1,5 +1,9 @@
 # 3.7 经济循环与财富分配
 
+> [工时过渡理论 · 以工时过渡代替裁员过渡](https://lmkljh.github.io/AI-Era-Guide/guide-texts/worktime.html)
+>
+> 假如 AI 节省了四分之一的劳动量，裁掉四分之一的人，和让每个人每天少工作两小时，对家庭收入、企业利润和社会消费分别意味着什么？
+
 > [经济循环与制度转型 · 原问题集](/04-research/distribution-questions)
 
 思想纲领提出：当智力服务日益廉价，劳动与收入之间的关系可能变化，需要研究财富怎样在资本、劳动者和公众之间分配（[《思想纲领 V1.1》](/04-research/#principles)）。

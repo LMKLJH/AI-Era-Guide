@@ -181,6 +181,10 @@ export default defineConfig({
         "link": "/02-society/distribution"
       },
       {
+        "text": "专题 · 工时过渡理论",
+        "link": "https://lmkljh.github.io/AI-Era-Guide/guide-texts/worktime.html"
+      },
+      {
         "text": "3.8 政治制度、权力与社会治理",
         "link": "/02-society/governance"
       },
