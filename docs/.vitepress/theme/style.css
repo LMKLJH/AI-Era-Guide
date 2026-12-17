@@ -67,3 +67,14 @@
 .vp-doc .experiment p:first-child {margin-top:0}
 .vp-doc .experiment button {padding:7px 11px;margin:3px 7px 3px 0;color:var(--vp-c-brand-1);background:var(--vp-c-brand-soft);border-radius:7px;font-size:14px;font-weight:600}
 .vp-doc .experiment :focus-visible {outline:2px solid var(--vp-c-brand-1);outline-offset:2px}
+.branchmap{--wire:#83aaa3;display:flex;align-items:center;padding:22px 16px;background:var(--vp-c-bg-soft);border-radius:15px;margin:30px 0;line-height:1.55}
+.branchmap strong{width:32%;background:#135e59;color:white;padding:13px;border-radius:9px;text-align:center;text-wrap:balance}
+.branchmap>div{flex:1;position:relative;padding-left:36px}
+.branchmap>div:before,.branchmap>div>div:before{content:"";position:absolute;top:50%;left:0;width:19px;border-top:2px solid var(--wire)}
+.branchmap>div>div{position:relative;padding:9px 12px;background:var(--vp-c-bg);border-radius:8px;margin:12px 0;font-size:15px}
+.branchmap>div>div:before{left:-18px}
+.branchmap>div>div:after{content:"";position:absolute;left:-18px;top:-7px;bottom:-7px;border-left:2px solid var(--wire)}
+.branchmap>div>div:first-child:after{top:50%}
+.branchmap>div>div:last-child:after{bottom:50%}
+.branchmap b{display:block;color:var(--vp-c-brand-1)}
+@media(max-width:640px){.branchmap{display:block;padding:14px}.branchmap strong{display:block;width:100%}.branchmap>div{padding-left:27px}.branchmap>div:before{display:none}.branchmap>div>div:first-child:after{top:-12px}}

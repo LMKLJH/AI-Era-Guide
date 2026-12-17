@@ -32,7 +32,7 @@
 
 [先行者理论](https://lmkljh.github.io/AI-Era-Guide/guide-texts/pioneer.html) · [用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html)
 
-把长文的立场与 [4.3 的反例](/03-action/strategy) 放在一起读。先做可撤回的试验，与第一个投入全部资源，是两种决策。
+把长文的立场与 [我对先行和追风口的区分](/03-action/strategy) 放在一起读。先做可撤回的试验，与第一个投入全部资源，是两种决策。
 
 ## 教育、数学与文明
 
