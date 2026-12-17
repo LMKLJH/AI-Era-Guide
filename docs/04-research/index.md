@@ -16,7 +16,7 @@
 
 - [研究者的亲历与推演：当智能不再稀缺](/04-research/math-civilization-2026-11-23)　2026 年 11 月 23 日演讲整理。
 - [教育与科研未来图解](https://lmkljh.github.io/AI-Era-Guide/research-education-futures/index.html)　条件性推演，不能用作会议共识。
-- [EDU-003 博士培养](/questions/#edu-003) · [EDU-004 贡献归属](/questions/#edu-004) · [EDU-006 评价方式](/questions/#edu-006) · [P03 入门岗位跟踪](/library/log#p03)
+- [EDU-003 博士培养](/questions/#edu-003) · [EDU-004 贡献归属](/questions/#edu-004) · [EDU-006 评价方式](/questions/#edu-006)
 
 未获公开许可的圆桌录音、逐字稿、实名译文及私人交流不在此发布。以上问题由本项目独立表述，不能归给任何一位参会者。
 
@@ -36,7 +36,7 @@
 
 ## AGI 极端风险 PPT {#agi}
 
-[PPT原件](https://github.com/LMKLJH/AI-Era-Guide/blob/main/ppt/AGI极端风险·个人终极认知与生存预案体系.pptx)。采用风险问题、技术与分配的区分，以及生活和准备的取舍。原稿中的必然性、概率、固定储备和避险指令未直接当作科学结论或通用方案。
+[PPT原件](https://github.com/LMKLJH/AI-Era-Guide/blob/main/ppt/AGI极端风险·个人终极认知与生存预案体系.pptx) · [4.10 AGI 极端风险与个人生存预案](/03-action/risk)
 
 ## 可拓展监督 PPT {#supervision}
 

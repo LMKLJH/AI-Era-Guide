@@ -3,7 +3,7 @@ outline: [2, 3]
 ---
 # AI 时代的问题库
 
-75 个开放问题，按原编号保存。点章节号查看当前论证，章节末尾可回到具体问题。链接表示研究方向，不表示问题已经解决。
+75 个开放问题，按原编号保存。已有原稿的章节可从章末回到对应问题。链接表示研究方向，不表示问题已经解决。
 
 <script setup>
 import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
@@ -19,7 +19,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **INT-001**　人类智能的本质是什么？
 
-[1.1 智能的本质与实现原理](/01-ai/intelligence)
+[1.1 智能的本质与实现原理 · 待稿](/01-ai/intelligence)
 
 </div>
 
@@ -27,7 +27,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **INT-002**　人工智能的能力是否存在理论上的上限？
 
-[1.1 智能的本质与实现原理](/01-ai/intelligence) · [1.2 AI 发展的动力与制约因素](/01-ai/development) · [1.7 AI 发展的趋势与预测](/01-ai/forecast)
+[1.1 智能的本质与实现原理 · 待稿](/01-ai/intelligence) · [1.2 AI 发展的动力与制约因素](/01-ai/development) · [1.7 AI 发展的趋势与预测](/01-ai/forecast)
 
 </div>
 
@@ -43,7 +43,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **INT-004**　人类是否仍然具有AI无法替代的认知能力？
 
-[1.3 AI 的认知能力与局限性](/01-ai/reasoning) · [1.4 AI 的技术演化与未来形态](/01-ai/embodied) · [2.1 AI 工具与能力评估](/tools/agents)
+[1.3 AI 的认知能力与局限性](/01-ai/reasoning) · [1.4 AI 的技术演化与未来形态 · 待稿](/01-ai/embodied) · [2.1 AI 工具与能力评估](/tools/agents)
 
 </div>
 
@@ -51,7 +51,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **INT-005**　当知识生产成本趋近于零，什么样的知识仍然具有价值？
 
-[2.2 人机协作与任务组织](/tools/collaboration) · [2.5 AI 驱动的学习与科学研究](/tools/math-science)
+[2.2 人机协作与任务组织 · 待稿](/tools/collaboration) · [2.5 AI 驱动的学习与科学研究](/tools/math-science)
 
 </div>
 
@@ -59,7 +59,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **INT-006**　当答案越来越容易获得，提出问题的能力是否会成为更加稀缺的能力？
 
-[1.3 AI 的认知能力与局限性](/01-ai/reasoning) · [2.2 人机协作与任务组织](/tools/collaboration) · [2.5 AI 驱动的学习与科学研究](/tools/math-science)
+[1.3 AI 的认知能力与局限性](/01-ai/reasoning) · [2.2 人机协作与任务组织 · 待稿](/tools/collaboration) · [2.5 AI 驱动的学习与科学研究](/tools/math-science)
 
 </div>
 
@@ -77,7 +77,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **SAF-001**　人类与超级智能之间是否存在能够长期维持的共同利益？
 
-[1.5 意识、情感与智能生命](/01-ai/consciousness) · [4.10 风险管理与生存预案](/03-action/risk)
+[1.5 意识、情感与智能生命](/01-ai/consciousness) · [4.10 AGI 极端风险与个人生存预案](/03-action/risk)
 
 </div>
 
@@ -101,7 +101,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **SAF-004**　超级智能是否必然产生自我保护、资源获取和扩张的倾向？
 
-[1.4 AI 的技术演化与未来形态](/01-ai/embodied)
+[1.4 AI 的技术演化与未来形态 · 待稿](/01-ai/embodied)
 
 </div>
 
@@ -109,7 +109,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **SAF-005**　国家和企业之间的AI竞争是否会使安全研究陷入集体行动困境？
 
-[3.9 竞争演化与人类的被迫进化](/02-society/competition) · [4.10 风险管理与生存预案](/03-action/risk)
+[3.9 竞争演化与人类的被迫进化](/02-society/competition) · [4.10 AGI 极端风险与个人生存预案](/03-action/risk)
 
 </div>
 
@@ -311,7 +311,7 @@ AI安全不仅需要研究如何防止人工智能失控，还需要研究如何
 
 **ECO-008**　超级个体与超级组织之间的竞争将如何演化？
 
-[2.4 工作流与自动化生产](/tools/workflow) · [2.7 超级个体与商业模式](/tools/personal-ip) · [3.4 生产关系与社会组织重构](/02-society/organization)
+[2.4 工作流与自动化生产 · 待稿](/tools/workflow) · [2.7 超级个体与商业模式](/tools/personal-ip) · [3.4 生产关系与社会组织重构](/02-society/organization)
 
 </div>
 
@@ -451,7 +451,7 @@ AI安全不仅需要研究如何防止人工智能失控，还需要研究如何
 
 **IND-005**　普通人如何将AI转化为自己的实际生产力，而不仅仅是知识问答工具？
 
-[2.1 AI 工具与能力评估](/tools/agents) · [2.2 人机协作与任务组织](/tools/collaboration) · [2.4 工作流与自动化生产](/tools/workflow) · [2.6 AI 驱动的行业实践](/tools/industries)
+[2.1 AI 工具与能力评估](/tools/agents) · [2.2 人机协作与任务组织 · 待稿](/tools/collaboration) · [2.4 工作流与自动化生产 · 待稿](/tools/workflow) · [2.6 AI 驱动的行业实践](/tools/industries)
 
 </div>
 
@@ -631,7 +631,7 @@ AI安全不仅需要研究如何防止人工智能失控，还需要研究如何
 
 **CIV-011**　在无法准确预测未来的情况下，人类文明应该采取怎样的长期战略？
 
-[1.7 AI 发展的趋势与预测](/01-ai/forecast) · [3.12 未来社会形态与文明演化](/02-society/futures) · [4.10 风险管理与生存预案](/03-action/risk)
+[1.7 AI 发展的趋势与预测](/01-ai/forecast) · [3.12 未来社会形态与文明演化](/02-society/futures) · [4.10 AGI 极端风险与个人生存预案](/03-action/risk)
 
 </div>
 
@@ -639,7 +639,7 @@ AI安全不仅需要研究如何防止人工智能失控，还需要研究如何
 
 **CIV-012**　如何避免人类文明因为短期利益竞争而失去长期发展的可能性？
 
-[3.9 竞争演化与人类的被迫进化](/02-society/competition) · [4.10 风险管理与生存预案](/03-action/risk)
+[3.9 竞争演化与人类的被迫进化](/02-society/competition) · [4.10 AGI 极端风险与个人生存预案](/03-action/risk)
 
 </div>
 

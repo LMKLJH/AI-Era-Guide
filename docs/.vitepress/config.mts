@@ -14,7 +14,7 @@ export default defineConfig({
     "link": "/contents"
   },
   {
-    "text": "选读",
+    "text": "原稿",
     "link": "/paths"
   },
   {
@@ -85,7 +85,7 @@ export default defineConfig({
         "link": "/contents"
       },
       {
-        "text": "按问题选路线",
+        "text": "原稿索引",
         "link": "/paths"
       }
     ]
@@ -99,7 +99,7 @@ export default defineConfig({
         "link": "/01-ai/"
       },
       {
-        "text": "1.1 智能的本质与实现原理",
+        "text": "1.1 智能的本质与实现原理 · 待稿",
         "link": "/01-ai/intelligence"
       },
       {
@@ -111,7 +111,7 @@ export default defineConfig({
         "link": "/01-ai/reasoning"
       },
       {
-        "text": "1.4 AI 的技术演化与未来形态",
+        "text": "1.4 AI 的技术演化与未来形态 · 待稿",
         "link": "/01-ai/embodied"
       },
       {
@@ -141,7 +141,7 @@ export default defineConfig({
         "link": "/tools/agents"
       },
       {
-        "text": "2.2 人机协作与任务组织",
+        "text": "2.2 人机协作与任务组织 · 待稿",
         "link": "/tools/collaboration"
       },
       {
@@ -149,7 +149,7 @@ export default defineConfig({
         "link": "/tools/verification"
       },
       {
-        "text": "2.4 工作流与自动化生产",
+        "text": "2.4 工作流与自动化生产 · 待稿",
         "link": "/tools/workflow"
       },
       {
@@ -269,7 +269,7 @@ export default defineConfig({
         "link": "/03-action/resilience"
       },
       {
-        "text": "4.10 风险管理与生存预案",
+        "text": "4.10 AGI 极端风险与个人生存预案",
         "link": "/03-action/risk"
       },
       {

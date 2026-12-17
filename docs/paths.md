@@ -1,43 +1,49 @@
-# 按问题选一条路
+# 原稿索引
 
-不必先读完 37 章。找一件近期真要作决定的事，顺着它读三四篇。读完请留下能被另一个人检查的东西。
+## 数学、教育与科研 {#phd}
 
-## 我还要不要读博士？ {#phd}
+- [2.5 AI 驱动的学习与科学研究](/tools/math-science)
 
-先试一次[陌生证明的重建](/tools/math-science)，再看[大学究竟培养什么](/02-society/education)，最后核实[具体课题组能兑现什么](/03-action/career)。
+- [3.5 劳动、职业与人才体系变革](/02-society/jobs)
 
-带走一份访谈单。分别向一位在读生、一位毕业生和一位离开学术界的人询问，刚入组时做过的任务现在交给谁，后来者怎样获得相同训练。
+- [3.6 教育、科研与学术体系变革](/02-society/education)
 
-## 客户也能使用 AI，为什么还会付钱？ {#business}
+- [4.5 职业选择与事业发展](/03-action/career)
 
-先读[第一笔生意的实践记录](/tools/ai-business-notes)，把一个订单拆成[客户愿意交出去的环节](/tools/personal-ip)，再查[谁控制关系和复购](/02-society/organization)。
+## 长尾需求与商业实践 {#business}
 
-带走一张报价单。写进交付、修改、退款边界与客户需要投入的时间，找一位真实使用者试读。
+- [2.7 超级个体与商业模式](/tools/personal-ip)
 
-## 机器生产，顾客的钱从哪里来？ {#income}
+- [2.6 AI 驱动的行业实践](/tools/industries)
 
-先分清[哪些资源仍然稀缺](/02-society/value)，再追踪[一百元收入的去向](/02-society/distribution)。最后把同一家工厂放进[五种分配安排](/02-society/futures)。
+## 生产力与分配 {#income}
 
-带走两份家庭账单。一户有工资没有股权，一户持有资产。分别改动房租、商品价格和分红，看看谁最先遇到困难。
+- [3.1 人性、需求与资源稀缺性](/02-society/value)
 
-## AI 有创造力吗？ {#mind}
+- [3.3 智能工业化与生产力革命](/02-society/production)
 
-从[预测下一个词](/01-ai/intelligence)读到[怎样评价一个新构造](/01-ai/reasoning)，再看[创造与意识能否分别讨论](/01-ai/consciousness)。
+- [3.7 经济循环与财富分配](/02-society/distribution)
 
-带走一份盲评记录。揭开作者身份前后，你改变了哪一项打分？改变的是对作品的评价，还是对责任和贡献的判断？
+- [3.12 未来社会形态与文明演化](/02-society/futures)
 
-## 曾经最擅长的事失去优势，我怎么办？ {#identity}
+## 创造性与认知误区 {#mind}
 
-从[旧故事怎样失效](/02-society/stories)走到[人到底失去了什么](/02-society/meaning)，分开[真实需要与他人评价](/03-action/self)，再安排[一场有退路的试验](/03-action/planning)。
+- [1.3 AI 的认知能力与局限性](/01-ai/reasoning)
 
-带走一页日历。留出一段时间做一件没有人打分的事，再留一段时间为某个具体的人兑现一次承诺。
+- [4.1 思想解放与认知重建](/03-action/principles)
 
-## 如果 AI 比人更会判断，谁来决定？ {#power}
+## 个人战略与生活 {#identity}
 
-比较[谁设定目标](/01-ai/alignment)、[谁能驳回一个决定](/02-society/governance)、[谁承担参与竞争的代价](/02-society/competition)。回到[个人能够准备什么](/03-action/risk)。
+- [4.3 个人战略与竞争位置](/03-action/strategy)
 
-带走一张授权表。选择一个由算法参与的决定，标出提供信息、设置规则、作出决定、可以纠错和承受后果的人。
+- [4.9 精神力量与内心秩序](/03-action/resilience)
 
-## 想系统理解整个项目
+- [4.10 AGI 极端风险与个人生存预案](/03-action/risk)
 
-[前言](/preface) → [文明金字塔](/02-society/civilization) → [智能成为生产资料](/02-society/production) → [先行者理论](/03-action/strategy) → [参与讨论](/participate)
+## 控制、监督与制度 {#power}
+
+- [1.6 AI 安全、目标对齐与可控性](/01-ai/alignment)
+
+- [3.8 政治制度、权力与社会治理](/02-society/governance)
+
+- [3.9 竞争演化与人类的被迫进化](/02-society/competition)

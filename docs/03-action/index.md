@@ -8,50 +8,46 @@ comments: false
 
 </div>
 
-从一件正在犹豫的事开始。先检查判断和目标，再安排能力、事业、资源与关系。最后选一个月的时间，让现实有机会纠正你。
-
 ## [4.1 思想解放与认知重建](/03-action/principles) {#principles}
 
-什么证据能让你改变今天的判断？
+[AI时代的两大认知误区与两种傲慢](/guide-texts/cognitive-biases.txt)
 
 ## [4.2 人性、自我认识与人生目标](/03-action/self)
 
-一个人说“我不需要认可”，怎样知道他在说什么？
+[思想纲领 V1.1，第 5 页](/04-research/#principles)
 
 ## [4.3 个人战略与竞争位置](/03-action/strategy)
 
-走在人群前面，什么时候是优势，什么时候只是在替别人交学费？
+[先行者理论 · 走在人群前面，一定是对的](https://lmkljh.github.io/AI-Era-Guide/guide-texts/pioneer.html)
 
 ## [4.4 学习、能力建设与个人进化](/03-action/learning)
 
-答案随时可以调出来，还有什么必须长在自己脑子里？
+[用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html) · 第3章
 
 ## [4.5 职业选择与事业发展](/03-action/career)
 
-AI 已经能帮我做研究，我还要不要读博士？
+[用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html) · 第5章、第6章
 
 ## [4.6 财富积累与资源配置](/03-action/wealth)
 
-如果主要收入中断，你还有多少时间重新选择？
+[思想纲领 V1.1，第 9 页](/04-research/#principles)
 
 ## [4.7 表达、影响力与组织能力](/03-action/leadership)
 
-一千个人点赞以后，怎样才会有第二个人和你一起做事？
+[用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html) · 第7章、第8章、第9章
 
 ## [4.8 人际关系与情感需求](/03-action/relationships)
 
-有人随时愿意听我说话以后，为什么还想见某个具体的人？
+[旧站原文](https://github.com/LMKLJH/AI-Era-Guide/blob/af0e7c339637b69008c6458331ae6441cedde9d3/docs/03-action/relationships.md)
 
 ## [4.9 精神力量与内心秩序](/03-action/resilience)
 
-当最得意的本领突然变得普通，怎样度过第二天？
+[用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html) · 第10章
 
-## [4.10 风险管理与生存预案](/03-action/risk)
+## [4.10 AGI 极端风险与个人生存预案](/03-action/risk)
 
-怎样认真对待极端风险，又不把全部生活押在灾难预言上？
+[AGI极端风险·个人终极认知与生存预案体系](/04-research/#agi) · 据原 PPT 整理
 
 ## [4.11 行动规划与实践反馈](/03-action/planning)
 
-读到这里，怎样让接下来的四周与以前不同？
-
-[返回总目录](/contents) · [按角色选读](/paths)
+[旧站原文](https://github.com/LMKLJH/AI-Era-Guide/blob/af0e7c339637b69008c6458331ae6441cedde9d3/docs/03-action/planning.md)

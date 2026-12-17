@@ -8,6 +8,8 @@
 
 ## 阅读目录
 
+1.1、1.4、2.2、2.4 待稿。
+
 ### 底层原理 · AI 科学
 
 - [1.1 智能的本质与实现原理](docs/01-ai/intelligence.md)
@@ -54,7 +56,7 @@
 - [4.7 表达、影响力与组织能力](docs/03-action/leadership.md)
 - [4.8 人际关系与情感需求](docs/03-action/relationships.md)
 - [4.9 精神力量与内心秩序](docs/03-action/resilience.md)
-- [4.10 风险管理与生存预案](docs/03-action/risk.md)
+- [4.10 AGI 极端风险与个人生存预案](docs/03-action/risk.md)
 - [4.11 行动规划与实践反馈](docs/03-action/planning.md)
 
 ## 资料与维护

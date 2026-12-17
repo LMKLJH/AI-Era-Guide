@@ -8,34 +8,30 @@ comments: false
 
 </div>
 
-拿一道自己熟悉的题作参照，依次追问计算怎样完成、进步要付出什么代价、哪一种证据值得相信。最后把判断写成可以回头核对的预测。
-
 ## [1.1 智能的本质与实现原理](/01-ai/intelligence)
 
-从预测下一个词，到完成一段推理，中间发生了什么？
+待稿
 
 ## [1.2 AI 发展的动力与制约因素](/01-ai/development)
 
-增加算力以后，为什么有些任务几乎没变？
+[思想纲领 V1.1，第 3 页](/04-research/#principles)
 
 ## [1.3 AI 的认知能力与局限性](/01-ai/reasoning)
 
-怎样把“它究竟有没有创造力”变成可以争论的问题？
+[AI到底有没有创造性？](/guide-texts/creativity.txt)
 
 ## [1.4 AI 的技术演化与未来形态](/01-ai/embodied)
 
-从会说、会做，到能在现实世界里长期行动，还差几步？
+待稿
 
 ## [1.5 意识、情感与智能生命](/01-ai/consciousness)
 
-如果一个系统说自己害怕被关闭，这句话值多少证据？
+[AGI 极端风险，第 5 页](/04-research/#agi) · 原稿节选
 
 ## [1.6 AI 安全、目标对齐与可控性](/01-ai/alignment)
 
-每一条指令都执行得很好，为什么结果还会背离人的愿望？
+[可拓展监督，第 4、7、10 页](/04-research/#supervision)
 
 ## [1.7 AI 发展的趋势与预测](/01-ai/forecast)
 
-“三年内 AI 取代研究助理”，到时候怎么算猜对？
-
-[返回总目录](/contents) · [按角色选读](/paths)
+[用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html) · 第4章
