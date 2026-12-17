@@ -26,7 +26,7 @@
 - [2.4 工作流与自动化生产](docs/tools/workflow.md)
 - [2.5 AI 驱动的学习与科学研究](docs/tools/math-science.md)
 - [2.6 AI 驱动的行业实践](docs/tools/industries.md)
-- [2.7 超级个体与商业模式](docs/tools/personal-ip.md)
+- [2.7 长尾需求与一人公司](docs/tools/personal-ip.md)
 
 ### 社会推演 · 时代变革
 

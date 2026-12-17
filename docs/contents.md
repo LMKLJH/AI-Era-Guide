@@ -16,7 +16,7 @@
 - [2.4 工作流与自动化生产](/tools/workflow) · 待稿
 - [2.5 AI 驱动的学习与科学研究](/tools/math-science)
 - [2.6 AI 驱动的行业实践](/tools/industries)
-- [2.7 超级个体与商业模式](/tools/personal-ip)
+- [2.7 长尾需求与一人公司](/tools/personal-ip)
 
 ## [第 3 部分　社会推演 · 时代变革](/02-society/)
 - [3.1 人性、需求与资源稀缺性](/02-society/value)

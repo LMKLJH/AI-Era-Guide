@@ -303,7 +303,7 @@ AI安全不仅需要研究如何防止人工智能失控，还需要研究如何
 
 **ECO-007**　AI是否会使长尾需求得到充分满足，并催生大量超级个体？
 
-[2.6 AI 驱动的行业实践](/tools/industries) · [2.7 超级个体与商业模式](/tools/personal-ip) · [3.1 人性、需求与资源稀缺性](/02-society/value)
+[2.6 AI 驱动的行业实践](/tools/industries) · [2.7 长尾需求与一人公司](/tools/personal-ip) · [3.1 人性、需求与资源稀缺性](/02-society/value)
 
 </div>
 
@@ -311,7 +311,7 @@ AI安全不仅需要研究如何防止人工智能失控，还需要研究如何
 
 **ECO-008**　超级个体与超级组织之间的竞争将如何演化？
 
-[2.4 工作流与自动化生产 · 待稿](/tools/workflow) · [2.7 超级个体与商业模式](/tools/personal-ip) · [3.4 生产关系与社会组织重构](/02-society/organization)
+[2.4 工作流与自动化生产 · 待稿](/tools/workflow) · [2.7 长尾需求与一人公司](/tools/personal-ip) · [3.4 生产关系与社会组织重构](/02-society/organization)
 
 </div>
 
@@ -459,7 +459,7 @@ AI安全不仅需要研究如何防止人工智能失控，还需要研究如何
 
 **IND-006**　当知识和技术能力逐渐普及，个人的差异化价值来自哪里？
 
-[2.7 超级个体与商业模式](/tools/personal-ip) · [3.4 生产关系与社会组织重构](/02-society/organization) · [4.5 职业选择与事业发展](/03-action/career)
+[2.7 长尾需求与一人公司](/tools/personal-ip) · [3.4 生产关系与社会组织重构](/02-society/organization) · [4.5 职业选择与事业发展](/03-action/career)
 
 </div>
 
@@ -467,7 +467,7 @@ AI安全不仅需要研究如何防止人工智能失控，还需要研究如何
 
 **IND-007**　第一手经验、个人品牌、思想体系和真实社会关系是否会成为新的个人资产？
 
-[2.7 超级个体与商业模式](/tools/personal-ip) · [4.7 表达、影响力与组织能力](/03-action/leadership)
+[2.7 长尾需求与一人公司](/tools/personal-ip) · [4.7 表达、影响力与组织能力](/03-action/leadership)
 
 </div>
 

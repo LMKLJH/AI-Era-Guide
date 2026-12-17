@@ -139,7 +139,7 @@ export default defineConfig({
         "link": "/tools/industries"
       },
       {
-        "text": "2.7 超级个体与商业模式",
+        "text": "2.7 长尾需求与一人公司",
         "link": "/tools/personal-ip"
       }
     ]

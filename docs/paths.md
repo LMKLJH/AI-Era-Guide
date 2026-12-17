@@ -12,7 +12,7 @@
 
 ## 长尾需求与商业实践 {#business}
 
-- [2.7 超级个体与商业模式](/tools/personal-ip)
+- [2.7 长尾需求与一人公司](/tools/personal-ip)
 
 - [2.6 AI 驱动的行业实践](/tools/industries)
 

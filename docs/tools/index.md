@@ -32,6 +32,6 @@ comments: false
 
 [旧站原文](https://github.com/LMKLJH/AI-Era-Guide/blob/af0e7c339637b69008c6458331ae6441cedde9d3/docs/tools/industries.md)
 
-## [2.7 超级个体与商业模式](/tools/personal-ip)
+## [2.7 长尾需求与一人公司](/tools/personal-ip)
 
 [AI时代的长尾需求理论 · 完整图解](https://lmkljh.github.io/AI-Era-Guide/guide-texts/long-tail.html)
