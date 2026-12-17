@@ -18,7 +18,7 @@ comments: false
 
 ## [3.3 智能工业化与生产力革命](/02-society/production)
 
-[用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html) · 第1章
+[旧站原文](https://github.com/LMKLJH/AI-Era-Guide/blob/af0e7c339637b69008c6458331ae6441cedde9d3/docs/02-society/production.md)
 
 ## [3.4 生产关系与社会组织重构](/02-society/organization)
 

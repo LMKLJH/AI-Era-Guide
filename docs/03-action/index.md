@@ -26,7 +26,7 @@ comments: false
 
 ## [4.5 职业选择与事业发展](/03-action/career)
 
-[用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html) · 第5章、第6章
+[旧站原文](https://github.com/LMKLJH/AI-Era-Guide/blob/af0e7c339637b69008c6458331ae6441cedde9d3/docs/03-action/career.md)
 
 ## [4.6 财富积累与资源配置](/03-action/wealth)
 
