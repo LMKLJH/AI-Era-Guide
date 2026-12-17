@@ -78,3 +78,9 @@
 .branchmap>div>div:last-child:after{bottom:50%}
 .branchmap b{display:block;color:var(--vp-c-brand-1)}
 @media(max-width:640px){.branchmap{display:block;padding:14px}.branchmap strong{display:block;width:100%}.branchmap>div{padding-left:27px}.branchmap>div:before{display:none}.branchmap>div>div:first-child:after{top:-12px}}
+
+.vp-doc mjx-container[display="true"] { overflow-x:auto; overflow-y:hidden; max-width:100%; padding:.55em 0; }
+.vp-doc .science-map { margin:24px 0; background:var(--vp-c-bg-soft); padding:16px; border-radius:14px; text-align:center; line-height:1.65; font-size:15px }
+.science-map strong {color:var(--vp-c-brand-1)}
+.science-map .tracks {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0}
+.science-map .tracks div {background:var(--vp-c-bg);border-radius:10px;padding:12px 5px}

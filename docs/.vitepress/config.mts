@@ -2,6 +2,7 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   lang: 'zh-CN',
+  markdown: { math: true },
   title: 'AI时代指南',
   description: '从智能生产到社会秩序，再回到每个人今天的选择。',
   base: '/AI-Era-Guide/',

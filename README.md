@@ -8,13 +8,13 @@
 
 ## 阅读目录
 
-1.3 部分待稿，2.2、2.4 待稿。
+2.2、2.4 待稿。
 
 ### 底层原理 · AI 科学
 
 - [1.1 AI 的数学原理与智能本质](docs/01-ai/intelligence.md)
 - [1.2 AI 发展的动力、瓶颈与影响](docs/01-ai/development.md)
-- [1.3 世界模型、具身智能与机器人](docs/01-ai/embodied.md) · 部分待稿
+- [1.3 世界模型、具身智能与机器人](docs/01-ai/embodied.md)
 - [1.4 AI 能力边界与未来预测](docs/01-ai/forecast.md)
 - [1.5 AI 意识、安全与目标对齐](docs/01-ai/alignment.md)
 
