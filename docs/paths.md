@@ -28,7 +28,7 @@
 
 ## 创造性与认知误区 {#mind}
 
-- [1.3 AI 的认知能力与局限性](/01-ai/reasoning)
+- [1.4 AI 能力边界与未来预测](/01-ai/forecast)
 
 - [4.1 思想解放与认知重建](/03-action/principles)
 
@@ -42,7 +42,7 @@
 
 ## 控制、监督与制度 {#power}
 
-- [1.6 AI 安全、目标对齐与可控性](/01-ai/alignment)
+- [1.5 AI 意识、安全与目标对齐](/01-ai/alignment)
 
 - [3.8 政治制度、权力与社会治理](/02-society/governance)
 

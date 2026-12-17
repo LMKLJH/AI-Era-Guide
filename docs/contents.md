@@ -3,13 +3,11 @@
 [前言](/preface) · [原稿索引](/paths) · [资料库](/library/)
 
 ## [第 1 部分　底层原理 · AI 科学](/01-ai/)
-- [1.1 智能的本质与实现原理](/01-ai/intelligence) · 待稿
-- [1.2 AI 发展的动力与制约因素](/01-ai/development)
-- [1.3 AI 的认知能力与局限性](/01-ai/reasoning)
-- [1.4 AI 的技术演化与未来形态](/01-ai/embodied) · 待稿
-- [1.5 意识、情感与智能生命](/01-ai/consciousness)
-- [1.6 AI 安全、目标对齐与可控性](/01-ai/alignment)
-- [1.7 AI 发展的趋势与预测](/01-ai/forecast)
+- [1.1 AI 的数学原理与智能本质](/01-ai/intelligence)
+- [1.2 AI 发展的动力、瓶颈与影响](/01-ai/development)
+- [1.3 世界模型、具身智能与机器人](/01-ai/embodied) · 部分待稿
+- [1.4 AI 能力边界与未来预测](/01-ai/forecast)
+- [1.5 AI 意识、安全与目标对齐](/01-ai/alignment)
 
 ## [第 2 部分　落地实践 · AI 应用](/tools/)
 - [2.1 AI 工具与能力评估](/tools/agents)

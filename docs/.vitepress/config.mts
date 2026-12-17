@@ -98,34 +98,11 @@ export default defineConfig({
         "text": "分篇导读",
         "link": "/01-ai/"
       },
-      {
-        "text": "1.1 智能的本质与实现原理 · 待稿",
-        "link": "/01-ai/intelligence"
-      },
-      {
-        "text": "1.2 AI 发展的动力与制约因素",
-        "link": "/01-ai/development"
-      },
-      {
-        "text": "1.3 AI 的认知能力与局限性",
-        "link": "/01-ai/reasoning"
-      },
-      {
-        "text": "1.4 AI 的技术演化与未来形态 · 待稿",
-        "link": "/01-ai/embodied"
-      },
-      {
-        "text": "1.5 意识、情感与智能生命",
-        "link": "/01-ai/consciousness"
-      },
-      {
-        "text": "1.6 AI 安全、目标对齐与可控性",
-        "link": "/01-ai/alignment"
-      },
-      {
-        "text": "1.7 AI 发展的趋势与预测",
-        "link": "/01-ai/forecast"
-      }
+      {"text": "1.1 AI 的数学原理与智能本质", "link": "/01-ai/intelligence"},
+      {"text": "1.2 AI 发展的动力、瓶颈与影响", "link": "/01-ai/development"},
+      {"text": "1.3 世界模型、具身智能与机器人", "link": "/01-ai/embodied"},
+      {"text": "1.4 AI 能力边界与未来预测", "link": "/01-ai/forecast"},
+      {"text": "1.5 AI 意识、安全与目标对齐", "link": "/01-ai/alignment"}
     ]
   },
   {

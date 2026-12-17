@@ -38,7 +38,7 @@
 
 ## 可拓展监督 PPT {#supervision}
 
-[PPT原件](https://github.com/LMKLJH/AI-Era-Guide/blob/main/ppt/可拓展监督：当AI比人聪明时，人类如何不被它的谎言骗过.pptx)。采用监督结构作为讨论入口。示意数字不作为实测数据，缺少出处的定理暂不引用；具体问题见[1.6](/01-ai/alignment)。
+[PPT原件](https://github.com/LMKLJH/AI-Era-Guide/blob/main/ppt/可拓展监督：当AI比人聪明时，人类如何不被它的谎言骗过.pptx)。采用监督结构作为讨论入口。示意数字不作为实测数据，缺少出处的定理暂不引用；具体问题见[1.5 AI 意识、安全与目标对齐](/01-ai/alignment)。
 
 ## 思想阅读库（交互式附录） {#reading-library}
 

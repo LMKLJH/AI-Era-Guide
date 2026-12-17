@@ -19,7 +19,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **INT-001**　人类智能的本质是什么？
 
-[1.1 智能的本质与实现原理 · 待稿](/01-ai/intelligence)
+[1.1 AI 的数学原理与智能本质](/01-ai/intelligence)
 
 </div>
 
@@ -27,7 +27,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **INT-002**　人工智能的能力是否存在理论上的上限？
 
-[1.1 智能的本质与实现原理 · 待稿](/01-ai/intelligence) · [1.2 AI 发展的动力与制约因素](/01-ai/development) · [1.7 AI 发展的趋势与预测](/01-ai/forecast)
+[1.1 AI 的数学原理与智能本质](/01-ai/intelligence) · [1.2 AI 发展的动力、瓶颈与影响](/01-ai/development) · [1.4 AI 能力边界与未来预测](/01-ai/forecast)
 
 </div>
 
@@ -35,7 +35,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **INT-003**　人工智能能否形成真正独立的思想体系？
 
-[1.3 AI 的认知能力与局限性](/01-ai/reasoning)
+[1.4 AI 能力边界与未来预测](/01-ai/forecast)
 
 </div>
 
@@ -43,7 +43,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **INT-004**　人类是否仍然具有AI无法替代的认知能力？
 
-[1.3 AI 的认知能力与局限性](/01-ai/reasoning) · [1.4 AI 的技术演化与未来形态 · 待稿](/01-ai/embodied) · [2.1 AI 工具与能力评估](/tools/agents)
+[1.4 AI 能力边界与未来预测](/01-ai/forecast) · [1.3 世界模型、具身智能与机器人](/01-ai/embodied) · [2.1 AI 工具与能力评估](/tools/agents)
 
 </div>
 
@@ -59,7 +59,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **INT-006**　当答案越来越容易获得，提出问题的能力是否会成为更加稀缺的能力？
 
-[1.3 AI 的认知能力与局限性](/01-ai/reasoning) · [2.2 人机协作与任务组织 · 待稿](/tools/collaboration) · [2.5 AI 驱动的学习与科学研究](/tools/math-science)
+[1.4 AI 能力边界与未来预测](/01-ai/forecast) · [2.2 人机协作与任务组织 · 待稿](/tools/collaboration) · [2.5 AI 驱动的学习与科学研究](/tools/math-science)
 
 </div>
 
@@ -77,7 +77,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **SAF-001**　人类与超级智能之间是否存在能够长期维持的共同利益？
 
-[1.5 意识、情感与智能生命](/01-ai/consciousness) · [4.10 AGI 极端风险与个人生存预案](/03-action/risk)
+[1.5 AI 意识、安全与目标对齐](/01-ai/alignment) · [4.10 AGI 极端风险与个人生存预案](/03-action/risk)
 
 </div>
 
@@ -85,7 +85,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **SAF-002**　利益一致是否比意识问题和技术对齐更加根本？
 
-[1.5 意识、情感与智能生命](/01-ai/consciousness)
+[1.5 AI 意识、安全与目标对齐](/01-ai/alignment)
 
 </div>
 
@@ -93,7 +93,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **SAF-003**　人类能否在智能上远远落后于超级智能的情况下，仍然有效约束它？
 
-[1.6 AI 安全、目标对齐与可控性](/01-ai/alignment)
+[1.5 AI 意识、安全与目标对齐](/01-ai/alignment)
 
 </div>
 
@@ -101,7 +101,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **SAF-004**　超级智能是否必然产生自我保护、资源获取和扩张的倾向？
 
-[1.4 AI 的技术演化与未来形态 · 待稿](/01-ai/embodied)
+[1.5 AI 意识、安全与目标对齐](/01-ai/alignment)
 
 </div>
 
@@ -117,7 +117,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **SAF-006**　人类能否在超级智能出现之前建立有效的国际合作机制？
 
-[1.6 AI 安全、目标对齐与可控性](/01-ai/alignment)
+[1.5 AI 意识、安全与目标对齐](/01-ai/alignment)
 
 </div>
 
@@ -125,7 +125,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **SAF-007**　在缺乏前沿大模型和算力资源的情况下，高校能够如何有效参与AI安全研究？
 
-[1.2 AI 发展的动力与制约因素](/01-ai/development)
+[1.2 AI 发展的动力、瓶颈与影响](/01-ai/development)
 
 </div>
 
@@ -133,7 +133,7 @@ import QuestionFilter from '../.vitepress/theme/QuestionFilter.vue'
 
 **SAF-008**　一个完全服从人类控制者的超级智能，是否仍然可能威胁整个人类文明？
 
-[1.6 AI 安全、目标对齐与可控性](/01-ai/alignment) · [3.8 政治制度、权力与社会治理](/02-society/governance)
+[1.5 AI 意识、安全与目标对齐](/01-ai/alignment) · [3.8 政治制度、权力与社会治理](/02-society/governance)
 
 </div>
 
@@ -501,7 +501,7 @@ AI安全不仅需要研究如何防止人工智能失控，还需要研究如何
 
 **HUM-003**　AI能否真正替代人类之间的情感关系？
 
-[1.5 意识、情感与智能生命](/01-ai/consciousness) · [4.8 人际关系与情感需求](/03-action/relationships)
+[1.5 AI 意识、安全与目标对齐](/01-ai/alignment) · [4.8 人际关系与情感需求](/03-action/relationships)
 
 </div>
 
@@ -509,7 +509,7 @@ AI安全不仅需要研究如何防止人工智能失控，还需要研究如何
 
 **HUM-004**　当机器能够创造远超人类水平的艺术作品，人类创作还有什么价值？
 
-[1.3 AI 的认知能力与局限性](/01-ai/reasoning)
+[1.4 AI 能力边界与未来预测](/01-ai/forecast)
 
 </div>
 
@@ -517,7 +517,7 @@ AI安全不仅需要研究如何防止人工智能失控，还需要研究如何
 
 **HUM-005**　如果艺术的本质是体验的创造，那么AI时代艺术的价值将如何变化？
 
-[1.3 AI 的认知能力与局限性](/01-ai/reasoning)
+[1.4 AI 能力边界与未来预测](/01-ai/forecast)
 
 </div>
 
@@ -599,7 +599,7 @@ AI安全不仅需要研究如何防止人工智能失控，还需要研究如何
 
 **CIV-007**　人类与超级智能能否形成稳定的共生关系？
 
-[1.6 AI 安全、目标对齐与可控性](/01-ai/alignment) · [3.12 未来社会形态与文明演化](/02-society/futures)
+[1.5 AI 意识、安全与目标对齐](/01-ai/alignment) · [3.12 未来社会形态与文明演化](/02-society/futures)
 
 </div>
 
@@ -631,7 +631,7 @@ AI安全不仅需要研究如何防止人工智能失控，还需要研究如何
 
 **CIV-011**　在无法准确预测未来的情况下，人类文明应该采取怎样的长期战略？
 
-[1.7 AI 发展的趋势与预测](/01-ai/forecast) · [3.12 未来社会形态与文明演化](/02-society/futures) · [4.10 AGI 极端风险与个人生存预案](/03-action/risk)
+[1.4 AI 能力边界与未来预测](/01-ai/forecast) · [3.12 未来社会形态与文明演化](/02-society/futures) · [4.10 AGI 极端风险与个人生存预案](/03-action/risk)
 
 </div>
 
