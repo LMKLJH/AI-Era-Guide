@@ -18,7 +18,13 @@
 
 未获公开许可的圆桌录音、逐字稿、实名译文及私人交流不在此发布。
 
+## AI 生存风险研究
+
+[2026 年 AI 生存风险八条路径：论文导读](/04-research/ai-existential-risks-2026) · 原论文、情景数据库与风险分类。
+
 ## 企业与制度
+
+[劲牌工时过渡案例（2026-12-17）](/04-research/jingpai-worktime-2026) · 政策记录与后续调查。
 
 [智能组织案例](/04-research/organization-case)对照企业观点、技术架构与指南推演。[个人商业实践](/tools/ai-business-notes)记录一次需求验证为什么会推翻最初设想。[经济循环问题集](/04-research/distribution-questions)将收入、资产、需求与制度过渡拆开研究。
 
