@@ -34,6 +34,7 @@
 - [3.2 人类文明的底层结构与演化规律](docs/02-society/civilization.md)
 - [3.3 智能工业化与生产力革命](docs/02-society/production.md)
 - [3.4 生产关系与社会组织重构](docs/02-society/organization.md)
+  - [专题 · 先行者理论与智能经济闭环（完整互动图解）](https://lmkljh.github.io/AI-Era-Guide/guide-texts/ai-native-economy.html)
 - [3.5 劳动、职业与人才体系变革](docs/02-society/jobs.md)
 - [3.6 教育、科研与学术体系变革](docs/02-society/education.md)
 - [3.7 经济循环与财富分配](docs/02-society/distribution.md)
