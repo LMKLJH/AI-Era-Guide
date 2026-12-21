@@ -22,7 +22,7 @@ features:
     details: "竞争、稀缺性、教育科研与财富分配"
     link: /02-society/
   - title: "04　个体应对"
-    details: "思想纲领、先行者理论与 AGI 极端风险预案"
+    details: "思想纲领、先行理论与 AGI 极端风险预案"
     link: /03-action/
 ---
 

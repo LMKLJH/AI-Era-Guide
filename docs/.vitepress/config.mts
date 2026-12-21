@@ -169,7 +169,7 @@ export default defineConfig({
         "link": "/02-society/organization"
       },
       {
-        "text": "专题 · 先行者理论与智能经济闭环（完整互动图解）",
+        "text": "专题 · 先行理论与智能经济闭环（完整互动图解）",
         "link": "https://lmkljh.github.io/AI-Era-Guide/guide-texts/ai-native-economy.html"
       },
       {

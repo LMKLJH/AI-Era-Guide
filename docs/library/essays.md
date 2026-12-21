@@ -20,7 +20,7 @@
 
 ## 怎样争取行动的主动权？ {#action}
 
-[先行者理论](https://lmkljh.github.io/AI-Era-Guide/guide-texts/pioneer.html) · [用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html)
+[先行理论](https://lmkljh.github.io/AI-Era-Guide/guide-texts/pioneer.html) · [用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html)
 
 ## 教育、数学与文明
 
@@ -34,7 +34,7 @@
 | --- | --- | --- |
 | 2026-11-25 | 走下神坛，我们这一代人的觉醒 | [前言](/preface) |
 | 2026-11-28 | 认知麻痹与智识傲慢 | [4.1 认知重建](/03-action/principles) |
-| 2026-11-29 | AI 冲击下的先行者理论 | [4.3 个人战略](/03-action/strategy) |
+| 2026-11-29 | AI 冲击下的先行理论 | [4.3 个人战略](/03-action/strategy) |
 | 2026-12-13 | 概率搜索与创造力之争 | [1.4 AI 能力边界与未来预测](/01-ai/forecast) |
 | 2026-12-15 | 生产力提高，竞争会消失吗 | [3.1 稀缺性](/02-society/value) |
 | 2026-12-15 | 生产力提高会让我们进入共产主义社会吗 | [3.12 制度演化](/02-society/futures) |

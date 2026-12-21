@@ -18,9 +18,9 @@ comments: false
 
 ## [4.3 个人战略与竞争位置](/03-action/strategy)
 
-[先行者理论 · 走在人群前面，一定是对的](https://lmkljh.github.io/AI-Era-Guide/guide-texts/pioneer.html)
+[先行理论 · 走在人群前面，一定是对的](https://lmkljh.github.io/AI-Era-Guide/guide-texts/pioneer.html)
 
-[专题 · 先行者理论与智能经济闭环（完整互动图解）](https://lmkljh.github.io/AI-Era-Guide/guide-texts/ai-native-economy.html)
+[专题 · 先行理论与智能经济闭环（完整互动图解）](https://lmkljh.github.io/AI-Era-Guide/guide-texts/ai-native-economy.html)
 
 ## [4.4 学习、能力建设与个人进化](/03-action/learning)
 

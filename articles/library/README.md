@@ -12,5 +12,5 @@
 | 3.9 | [竞争规律与人类的被迫进化](competitive-pressure.md) | 竞争压力如何改变个体与组织的选择 |
 | 3.3 | [从数字智能结构优势到竞争主体演化](digital-intelligence.pdf) | 结构优势转化为竞争优势的条件 |
 | 3.6 | [科研与教育制度的未来推演](../../docs/public/research-education-futures/index.html) | 站内图解版 |
-| 4.3 | [先行者理论](pioneer.html) | 先行探索的理由与行动 |
+| 4.3 | [先行理论](pioneer.html) | 先行探索的理由与行动 |
 | 附录 | [思想阅读库](../../docs/public/reading-library/index.html) | 交互式阅读附录 |
