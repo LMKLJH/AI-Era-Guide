@@ -35,3 +35,5 @@ comments: false
 ## [2.7 长尾需求与一人公司](/tools/personal-ip)
 
 [AI时代的长尾需求理论 · 完整图解](https://lmkljh.github.io/AI-Era-Guide/guide-texts/long-tail.html)
+
+[专题 · 先行者理论与智能经济闭环（完整互动图解）](https://lmkljh.github.io/AI-Era-Guide/guide-texts/ai-native-economy.html)
