@@ -1,6 +1,8 @@
 # 4.3 个人战略与竞争位置
 
 > [先行者理论 · 走在人群前面，一定是对的](https://lmkljh.github.io/AI-Era-Guide/guide-texts/pioneer.html)
+>
+> [专题 · 先行者理论与智能经济闭环（完整互动图解）](https://lmkljh.github.io/AI-Era-Guide/guide-texts/ai-native-economy.html)
 
 ## 一、为什么越来越多的人不敢面对 AI？
 
