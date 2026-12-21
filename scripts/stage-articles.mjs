@@ -2,7 +2,7 @@
 import { mkdir, copyFile } from 'node:fs/promises'
 const files = [
   'cognitive-biases.txt', 'competition.txt', 'competition-short.txt',
-  'strategy.html', 'institutions.html', 'future-society-v2.html',
+  'strategy.html', 'institutions.html', 'future-society-v2.html', 'ai-native-economy.html',
   'library/creativity.txt', 'library/long-tail.html', 'library/pioneer.html',
   'library/competitive-pressure.md', 'library/digital-intelligence.pdf'
 ]
