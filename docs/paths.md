@@ -14,6 +14,8 @@
 
 - [2.7 长尾需求与一人公司](/tools/personal-ip)
 
+- [专题 · 先行者理论与智能经济闭环（完整互动图解）](https://lmkljh.github.io/AI-Era-Guide/guide-texts/ai-native-economy.html)
+
 - [2.6 AI 驱动的行业实践](/tools/industries)
 
 ## 生产力与分配 {#income}

@@ -20,6 +20,8 @@ comments: false
 
 [先行者理论 · 走在人群前面，一定是对的](https://lmkljh.github.io/AI-Era-Guide/guide-texts/pioneer.html)
 
+[专题 · 先行者理论与智能经济闭环（完整互动图解）](https://lmkljh.github.io/AI-Era-Guide/guide-texts/ai-native-economy.html)
+
 ## [4.4 学习、能力建设与个人进化](/03-action/learning)
 
 [用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html) · 第3章
