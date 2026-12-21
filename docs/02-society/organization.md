@@ -1,5 +1,7 @@
 # 3.4 生产关系与社会组织重构
 
+> [专题 · 先行者理论与智能经济闭环（完整互动图解）](https://lmkljh.github.io/AI-Era-Guide/guide-texts/ai-native-economy.html)
+
 > [用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html) · 第2章
 
 ## 谁有最强的模型，谁就赢了？
