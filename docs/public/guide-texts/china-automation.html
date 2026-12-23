@@ -1,0 +1,89 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>中国经济闭环实验室｜AI时代指南</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1100px;padding:4vw 5vw 70px;font:16px/1.8 system-ui,sans-serif;background:#f7f7f2;color:#172f36}a{color:#146b65}h1,h2{line-height:1.35;letter-spacing:-.03em}h1{font-size:clamp(31px,5vw,52px)}h2{margin-top:2em}small,.note{color:#52656b;font-size:14px}header{border-bottom:2px solid;padding-bottom:20px}button{padding:9px 14px;background:#fff;border:1px solid #a7c2bf;color:#12574f;border-radius:6px;cursor:pointer;font:inherit;font-size:14px;margin:3px}button:hover{background:#d6eee5}.row,.tiles{display:grid;grid-template-columns:1fr 1fr;gap:15px 30px}label{font-size:14px}output{float:right;font-weight:bold}input{width:100%;accent-color:#147864}.tiles{grid-template-columns:repeat(4,1fr);gap:8px;margin:22px 0}.tiles div,section{background:white;border:1px solid #dee4df;border-radius:12px;padding:16px}.tiles strong{display:block;font-size:clamp(21px,3vw,29px);line-height:1.4}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:right;font-size:14px;font-variant-numeric:tabular-nums}td,th{padding:10px;border-bottom:1px solid #d9dfdb}th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:#f7f7f2}thead{background:#e6ece9}.bad{color:#a44222}.ok{color:#06705c}aside{padding:14px 18px;border-left:4px solid #217f72;background:#e1efea;margin:18px 0}article{max-width:810px}summary{cursor:pointer;font-weight:600}details{margin:18px 0}code{white-space:normal} @media(max-width:680px){.tiles{grid-template-columns:1fr 1fr}.row{grid-template-columns:1fr}section{padding:12px}td,th{padding:8px}body{font-size:15px}}@media print{button,input{display:none}.scroll{overflow:visible}td,th{padding:3px;font-size:10px}}</style>
+<header><a href="../02-society/liu-qingfeng.html">← AI时代指南 / 刘庆峰之问</a><h1>机器接手工作以后，<br>谁来接住购买力？</h1>中国经济闭环实验室 · 2025 年数据基准 · 2026 年 12 月 23 日<br><small>静态分配边界与十年过渡试算。所有自动化率均为情景输入，不对应未来某一年。</small></header>
+<p>先试试两件事。把同一笔钱分别用于全民分红和缩时补薪，观察受冲击家庭的缺口。再把设备采购对国内需求的贡献从 90% 调低到 60%，看分配方案为什么突然失效。</p>
+<section><div id="controls" class="row"></div><p><button onclick="resetAll()">基准情景</button><button onclick="setCase(90,0,90,0)">九成替代、无新岗位</button><button onclick="setCase(60,25,60,0)">设备支出外流</button><button onclick="setCase(60,25,90,10)">原保障资金承压</button></p><small>自动化率按原有带薪工时计。新增工作按补回的工资额计。滑块均为假设，可查看下方公式。</small></section>
+<div class="tiles" id="tiles"></div><aside id="verdict" aria-live="polite"></aside>
+<h2>同样的技术，八种分法</h2>
+<p>前三项按年计，单位万亿元。后三项为受影响代表居民维持原消费尚缺的元数，均为人均每年。正的订单差表示有额外需求，可能带来涨价。资金不足时不推算订单。</p>
+<div class="scroll"><table><thead><tr><th>制度</th><th>返还额</th><th>资金缺口</th><th>国内订单差</th><th>全国缺口</th><th>城镇缺口</th><th>农村缺口</th><th>检验</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="note">横向滚动可查看全部列。通过只代表在静态预算内，三个代表居民均能负担原消费，且首轮订单不减。未考察供给瓶颈、逐户贫困和长期均衡。即使筹资不足，家庭栏也按承诺兑现计算。</p>
+<h2>自动化继续提高，会在哪里碰壁？</h2>
+<p>下表只改变自动化率，沿用上面的其他设置。金额为每年万亿元。最后一列指等额分红下，失去工资的全国代表居民每年还差多少元。受冲击者比例随替代扩大，受冲击者并非每个人都只损失部分工资。</p>
+<div class="scroll"><table><thead><tr><th>原工时替代</th><th>工资净损失</th><th>集中减员订单差</th><th>可分配上限</th><th>需求所需最低返还</th><th>等额分红后个人缺口</th></tr></thead><tbody id="sweep"></tbody></table></div>
+<h2>过渡期的十年账本</h2>
+<p>假设冲击从零等步增加，在第十年达到上面的设定值。每年优先付设备费用、补原保障缺口，再尽量执行“定向＋分红”。比较当年到账与晚一年到账。延迟方案初始没有储备，只发上年计划中有资金支持的金额，末年未发部分留到次年。表中列出每年首轮订单差，单位万亿元。</p>
+<div class="scroll"><table><thead><tr><th>年次</th><th>工时替代</th><th>当年可兑付</th><th>当年到账订单差</th><th>延迟到账订单差</th><th>延后支付额</th></tr></thead><tbody id="years"></tbody></table></div>
+<aside id="delay"></aside>
+<button onclick="download()">导出全部情景 CSV</button><button onclick="window.print()">打印当前结果</button>
+<article><h2>校准了什么</h2>
+<div class="scroll"><table><thead><tr><th>人均每年，元</th><th>可支配收入 Y</th><th>工资 W</th><th>消费 C</th><th>失去全部工资后的缺口</th></tr></thead><tbody>
+<tr><td>全国</td><td>43,377</td><td>24,555</td><td>29,476</td><td>10,654</td></tr>
+<tr><td>城镇</td><td>56,502</td><td>34,373</td><td>35,869</td><td>13,740</td></tr>
+<tr><td>农村</td><td>24,456</td><td>10,402</td><td>20,259</td><td>6,205</td></tr></tbody></table></div>
+<p>全国按年末 14.0489 亿人口近似放大，得调查口径工资性收入约 34.50 万亿元、消费约 41.41 万亿元。2025 年初步核算 GDP 为 140.1879 万亿元，一般公共预算收入 21.6045 万亿元、支出 28.7395 万亿元。它们仅用作量级比较，预算收入已有用途。住户调查乘人口不能替代国民账户劳动报酬和居民最终消费，城乡两行用于压力测试，不加总、不推断人数。</p>
+<p>假如另给每人每月 1,000 元，全年毛支出约 16.86 万亿元，约为当年一般公共预算收入的 78%。这没有扣税收回流、既有福利替代，也不能据此断言可行或不可行。基准情景采用随结余变化的分红，和固定额度承诺有区别。</p>
+<h2>怎样复算</h2>
+<p><b>第一步 · 劳动冲击。</b> 设 a 为替代比例，r 为新增工作补回的原损失比例，x = a(1−r)。全国人均工资损失 L = 24,555x。集中减员假定 x 比例的同质居民失去全部工资，其余不变。均摊假定每人损失 x 比例工资。两种都是边界情景，x 不能解释为现实失业率。经营、财产和原转移收入先保持不变。</p>
+<p><b>第二步 · 资金从哪来。</b> 在原产品售价和销量下，假定居民工资每少一元，就有一元可重排。kL 用于每年新增的设备更新、运维和能源，fL 用于填补维持原保障所需的资金流失。剩余 B = (1−k−f)L。企业补薪、税收转移和社会分红共用这个上限。原有公共预算没有再借用。这里假设可以调动全部结余，忽略议价、征管和资本外移，所以是偏乐观的筹资上限。现实中还需核算雇主成本与居民净工资差异。</p>
+<p><b>第三步 · 家庭能否承担原消费。</b> 集中时算 max(0, C−Y+W−个人补偿)，均摊时把 W 换成 xW。允许耗尽当年原有储蓄流量，不借新债、不卖存量资产。生活线是原消费篮子的成本，不是官方贫困线。固定 2025 年价格，不给房租、食品和电子产品强加同样的降价幅度。</p>
+<p><b>第四步 · 国内订单。</b> 令 T 为全国人均返还额。m 和 c 是居民工资与返还、资本留存分别转为当期国内消费或新增投资的比例，d 是设备运维支出形成的国内新增订单比例。其余支出与净外需不变。国内首轮订单差为</p>
+<aside>ΔD = −mL + mT + c(B−T) + dkL<br>最低返还额 T* = max(0, (mL−cB−dkL)/(m−c))</aside>
+<p>滑块限定 m 大于 c。若 m 等于 c，分配只影响谁能消费，不改变这个模型的总订单。若 m 小于 c，返还反而可能压低当期订单。在 L 为正时，资金充足和需求不减能同时实现，要求 <b>dk ≥ m(k+f)</b>。这是把 T=B 代回得到的必要且充分条件，仅针对这两道门槛。定向＋分红还要求每元工资损失至少剩下 13,740 ÷ 24,555 ≈ 56% 可用于补偿。若上限都不够，须改变采购、供给、其他需求或资金来源。把 ΔD 当作 GDP 损失会夸大模型能回答的问题。</p>
+<details open><summary>每项制度怎么支付</summary>
+<ul><li>集中减员和均摊工时均不返还。定向补缺只给失去工资者每人 10,654 元，按全国代表值算。</li><li>等额分红和缩时补薪都把 bL 均分，前者集中失薪，后者分摊失薪。b 为可调的工资损失返还比例。</li><li>定向＋分红先按三个样本中最大缺口给每位完全失薪者 13,740 元，若未达到 T*，差额全民均分。这个规则会多补部分家庭，目的在于不依赖精确家计调查。</li><li>缩时动态补薪把 T* 与三个样本均摊后的未补缺口取最大值，按人均等补贴。两项动态方案按约束倒推，因此达标本身不构成其优越性的证据。</li><li>缩时保全薪在全国总量上返还 L，按各自工资损失补足。需另筹 kL+fL，亦可由额外生产率收益承担。</li></ul></details>
+<h2>为什么十年后仍不能下定论</h2>
+<p>十年表描述逐年冲击和支付时滞。上一年订单减少不会自动引发下一轮裁员，储蓄也没有自动变成投资。暂未估计资本存量、折旧率、供给弹性、银行信贷、债务利息、税收反馈和跨行业转岗。要判断长期稳定性，还要观察新增投资能否维持机器性能、公共基金在低收益年份能否兑付、基本服务能否扩容，以及各收入分位的实际消费。真正的测试应使用家庭微观数据、企业替代前后账本及投入产出表分别估计不同参数。</p>
+<p><a href="https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962321.html">国家统计局 · 2025 居民收入和消费支出（表 1—3）</a><br><a href="https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html">国家统计局 · 2025 年统计公报</a><br><a href="https://gks.mof.gov.cn/tongjishuju/202601/t20260130_3982923.htm">财政部 · 2025 年财政收支情况</a></p></article>
+<script>function simulate(a,r,k,d,m,c,f,b){
+ const W=24555,Y=43377,C=29476,P=0.00140489
+ const x=a*(1-r), L=W*x, B=L*(1-k-f), H=Math.max(0,C-Y+W),target=x*H
+ const threshold=(m*L-d*k*L-c*B)/(m-c)
+ const mixed=Math.max(13740*x,threshold,0)
+ const policies=[
+ ['集中减员',0,0,0,false],
+ ['均摊工时',0,0,0,true],
+ ['定向补缺',target,H,0,false],
+ ['等额分红',b*L,b*L,b*L,false],
+ ['缩时补薪',b*L,b*L,b*L,true],
+ ['定向＋分红',mixed,13740+mixed-13740*x,mixed-13740*x,false],
+ ['缩时动态补薪',Math.max(0,threshold,L-13901,34373*x-20633,10402*x-4197),Math.max(0,threshold,L-13901,34373*x-20633,10402*x-4197),0,true],
+ ['缩时保全薪',L,L,L,true]]
+ return policies.map(([name,T,benefit,other,spread])=>{
+ const remain=B-T, short=Math.max(0,-remain)
+ const D=-m*L+d*k*L+c*Math.max(0,remain)+m*T
+ function gap(y,w,z){return x===0?0:Math.max(0,z-y+w*(spread?x:1)-(name==="缩时保全薪"?w*x:benefit))}
+ const home=gap(Y,W,C),urban=gap(56502,34373,35869),rural=gap(24456,10402,20259)
+ const extra=Math.max(0,-D), pass=short<1e-6&&Math.max(home,urban,rural)<1e-6&&extra<1e-6
+ return {name,x,L,T,B,threshold,mixed,short,D,home,urban,rural,pass,remain,extra}
+ })
+}
+const el=id=>document.getElementById(id),defs=[['原带薪工时被替代 a',0,100,60],['新工作补回工资损失 r',0,100,25],['设备、更新及运维占比 k',0,50,20],['设备支出的国内订单比例 d',0,100,90],['居民新增国内支出比例 m',55,100,80],['资本留存国内支出比例 c',0,50,30],['原保障资金缺口占比 f',0,30,0],['固定返还占工资损失比例 b',0,100,60]]
+el('controls').innerHTML=defs.map(([n,min,max,v],i)=>'<label>'+n+'<output id="v'+i+'"></output><input id="i'+i+'" type="range" min="'+min+'" max="'+max+'" value="'+v+'" oninput="draw()"></label>').join('')
+const cash=x=>(Math.abs(x)<1e-6?0:x*.00140489).toFixed(2),row=arr=>'<tr>'+arr.map(y=>'<td>'+y+'</td>').join('')+'</tr>'
+let csv=[]
+function resetAll(){defs.forEach((a,i)=>el('i'+i).value=a[3]);draw()}
+function setCase(a,r,d,f){resetAll();[a,r,null,d,null,null,f].forEach((v,i)=>{if(v!==null)el('i'+i).value=v});draw()}
+function draw(){
+const args=defs.map((s,i)=>{let t=+el('i'+i).value;el('v'+i).textContent=t+'%';return t/100})
+const [a,r,k,d,m,c,f,b]=args,results=simulate(...args),{x,L,B,threshold}=results[0],minimum=Math.max(0,threshold)
+el('tiles').innerHTML=[['净工资冲击',(x*100).toFixed(1)+'%'],['年少发工资',cash(L)+' 万亿'],['可调动上限',cash(B)+' 万亿'],['稳订单最低返还',cash(minimum)+' 万亿']].map(v=>'<div><small>'+v[0]+'</small><strong>'+v[1]+'</strong></div>').join('')
+el('verdict').textContent=L<1e-8?'没有净工资冲击，各方案重合。':minimum>B+1e-7?'用尽可分配结余后，国内订单仍缺 '+cash(m*(L-B)-d*k*L)+' 万亿元。仅靠改分法无法补齐。':'要让首轮订单不减，至少返还工资损失的 '+(100*minimum/L).toFixed(1)+'%。与可调动上限之间还剩 '+cash(B-minimum)+' 万亿元。'
+csv=[['2025基准','全国','城镇','农村'],['可支配收入',43377,56502,24456],['工资',24555,34373,10402],['消费',29476,35869,20259],['人口万人',140489],...defs.map((s,i)=>[s[0],args[i]]),['自动化率','制度','净工资损失_万亿元','资金上限_万亿元','返还_万亿元','资金缺口_万亿元','订单差_万亿元','全国缺口_元','城镇缺口_元','农村缺口_元','通过']]
+el('rows').innerHTML=results.map(z=>row([z.name,cash(z.T),cash(z.short),z.short>1e-6?'—':cash(z.D),...[z.home,z.urban,z.rural].map(u=>Math.round(u)),z.pass?'<b class="ok">通过</b>':'<span class="bad">'+[z.short>1e-6?'筹资':'',z.short<=1e-6&&z.D< -1e-6?'订单':'',Math.max(z.home,z.urban,z.rural)>1e-6?'生活':''].filter(Boolean).join('、')+'</span>'])).join('')
+el('sweep').innerHTML=[...new Set([0,20,40,60,80,90,100,Math.round(a*100)])].sort((u,v)=>u-v).map(i=>{
+const z=simulate(i/100,...args.slice(1)),q=z[0]
+z.forEach(t=>csv.push([i/100,t.name,...[t.L,t.B,t.T,t.short].map(y=>y*.00140489),t.short>1e-6?'':t.D*.00140489,t.home,t.urban,t.rural,t.pass]))
+return row([i+'%',cash(q.L),cash(q.D),cash(q.B),cash(Math.max(q.threshold,0)),Math.round(z[3].home)])}).join('')
+let prev=0,total=0
+csv.push(['年次','自动化率','当年可兑付_万亿元','当年到账订单差_万亿元','延迟到账订单差_万亿元','延后支付额_万亿元'])
+el('years').innerHTML=Array.from({length:10},(_,i)=>{
+let t=simulate(a*(i+1)/10,...args.slice(1))[5],p=Math.min(t.T,t.B),D=-m*t.L+d*k*t.L+c*(t.B-p)+m*p,delayed=D-m*(p-prev),val=[p,D,delayed,p-prev]
+total+=D-delayed;prev=p;csv.push([i+1,a*(i+1)/10,...val.map(y=>y*.00140489)])
+return row([i+1,(a*10*(i+1)).toFixed(1)+'%',...val.map(cash)])}).join('')
+el('delay').textContent='十年内，延迟方案累计少形成 '+cash(total)+' 万亿元首轮订单。期末待发 '+cash(prev)+' 万亿元。这是支付时点差异，不能当作永久损失。'
+}
+function download(){const url=URL.createObjectURL(new Blob(['\ufeff'+csv.map(r=>r.join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));const link=document.createElement('a');link.href=url;link.download='中国经济闭环情景.csv';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+draw()
+</script></html>
