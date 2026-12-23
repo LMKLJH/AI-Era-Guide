@@ -46,6 +46,8 @@ comments: false
 
 [AI时代制度演化与未来社会图谱 · 原图解](https://lmkljh.github.io/AI-Era-Guide/guide-texts/future-society-v2.html)
 
+[专题 · AI 的不可能三角？普惠、安全与分权](/02-society/ai-trilemma)
+
 ## [3.9 竞争演化与人类的被迫进化](/02-society/competition)
 
 [竞争规律与人类的被迫进化](https://github.com/LMKLJH/AI-Era-Guide/blob/main/articles/library/competitive-pressure.md)

@@ -197,6 +197,10 @@ export default defineConfig({
         "link": "/02-society/governance"
       },
       {
+        "text": "专题 · AI 的不可能三角？",
+        "link": "/02-society/ai-trilemma"
+      },
+      {
         "text": "3.9 竞争演化与人类的被迫进化",
         "link": "/02-society/competition"
       },
