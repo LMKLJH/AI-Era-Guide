@@ -18,3 +18,5 @@
 - [POL-001 · AI能否改变现有的政治权力结构？](/questions/#pol-001)
 - [IND-006 · 当知识和技术能力逐渐普及，个人的差异化价值来自哪里？](/questions/#ind-006)
 - [CIV-004 · 智能生产力的普及与智能控制权的集中，是否会成为AI时代的主要矛盾之一？](/questions/#civ-004)
+
+- [专题 · AI时代社会变革：主要矛盾的动态演化](/02-society/social-contradictions)

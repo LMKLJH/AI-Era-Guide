@@ -26,6 +26,8 @@ comments: false
 
 [用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html) · 第2章
 
+[专题 · AI时代社会变革：主要矛盾的动态演化](/02-society/social-contradictions)
+
 ## [3.5 劳动、职业与人才体系变革](/02-society/jobs)
 
 [思想纲领 V1.1，第 7 页](/04-research/#principles)

@@ -173,6 +173,10 @@ export default defineConfig({
         "link": "https://lmkljh.github.io/AI-Era-Guide/guide-texts/ai-native-economy.html"
       },
       {
+        "text": "专题 · AI时代社会变革：主要矛盾的动态演化",
+        "link": "/02-society/social-contradictions"
+      },
+      {
         "text": "3.5 劳动、职业与人才体系变革",
         "link": "/02-society/jobs"
       },

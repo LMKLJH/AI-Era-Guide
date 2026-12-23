@@ -255,7 +255,7 @@ AI安全不仅需要研究如何防止人工智能失控，还需要研究如何
 
 **ECO-001**　当人类劳动不再是主要生产力，财富应该依据什么进行分配？
 
-[3.7 经济循环与财富分配](/02-society/distribution) · [3.12 未来社会形态与文明演化](/02-society/futures)
+[3.7 经济循环与财富分配](/02-society/distribution) · [3.12 未来社会形态与文明演化](/02-society/futures) · [专题 · AI时代社会变革：主要矛盾的动态演化](/02-society/social-contradictions)
 
 </div>
 
@@ -551,7 +551,7 @@ AI安全不仅需要研究如何防止人工智能失控，还需要研究如何
 
 **CIV-001**　AI时代人类文明的主要矛盾是什么？
 
-[3.3 智能工业化与生产力革命](/02-society/production)
+[3.3 智能工业化与生产力革命](/02-society/production) · [专题 · AI时代社会变革：主要矛盾的动态演化](/02-society/social-contradictions)
 
 </div>
 
@@ -575,7 +575,7 @@ AI安全不仅需要研究如何防止人工智能失控，还需要研究如何
 
 **CIV-004**　智能生产力的普及与智能控制权的集中，是否会成为AI时代的主要矛盾之一？
 
-[3.3 智能工业化与生产力革命](/02-society/production) · [3.4 生产关系与社会组织重构](/02-society/organization)
+[3.3 智能工业化与生产力革命](/02-society/production) · [3.4 生产关系与社会组织重构](/02-society/organization) · [专题 · AI时代社会变革：主要矛盾的动态演化](/02-society/social-contradictions)
 
 </div>
 

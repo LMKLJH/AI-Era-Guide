@@ -20,3 +20,5 @@ One Person Team意味着个人能够调用更多生产条件；多个强个体�
 - [ECO-003 · AI创造的财富最终会集中于少数人，还是普惠整个社会？](/questions/#eco-003)
 - [CIV-001 · AI时代人类文明的主要矛盾是什么？](/questions/#civ-001)
 - [CIV-004 · 智能生产力的普及与智能控制权的集中，是否会成为AI时代的主要矛盾之一？](/questions/#civ-004)
+
+- [专题 · AI时代社会变革：主要矛盾的动态演化](/02-society/social-contradictions)
