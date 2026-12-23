@@ -36,6 +36,8 @@ comments: false
 
 ## [3.7 经济循环与财富分配](/02-society/distribution)
 
+[专题 · 刘庆峰之问：如果十个人就能养活一百个人](/02-society/liu-qingfeng)
+
 [工时过渡理论 · 以工时过渡代替裁员过渡](https://lmkljh.github.io/AI-Era-Guide/guide-texts/worktime.html)
 
 [经济循环与制度转型 · 原问题集](/04-research/distribution-questions)

@@ -27,6 +27,7 @@
 - [3.5 劳动、职业与人才体系变革](/02-society/jobs)
 - [3.6 教育、科研与学术体系变革](/02-society/education)
 - [3.7 经济循环与财富分配](/02-society/distribution)
+  - [专题 · 刘庆峰之问：如果十个人就能养活一百个人](/02-society/liu-qingfeng)
   - [工时过渡理论 · 以工时过渡代替裁员过渡](https://lmkljh.github.io/AI-Era-Guide/guide-texts/worktime.html)
 - [3.8 政治制度、权力与社会治理](/02-society/governance)
 - [3.9 竞争演化与人类的被迫进化](/02-society/competition)

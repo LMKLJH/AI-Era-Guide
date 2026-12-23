@@ -185,6 +185,10 @@ export default defineConfig({
         "link": "/02-society/distribution"
       },
       {
+        "text": "专题 · 刘庆峰之问：如果十个人就能养活一百个人",
+        "link": "/02-society/liu-qingfeng"
+      },
+      {
         "text": "专题 · 工时过渡理论",
         "link": "https://lmkljh.github.io/AI-Era-Guide/guide-texts/worktime.html"
       },
