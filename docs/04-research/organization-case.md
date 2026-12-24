@@ -106,7 +106,7 @@ AI 能力提升后，企业可以把更多知识工作拆解为可执行、可�
 
 - [《人民日报》：百度世界2026 聚焦人工智能 驱动组织进化](https://paper.people.com.cn/rmrb/pc/content/202611/13/content_30190926.html)
 - [新华网：百度世界2026相关报道](https://www.xinhuanet.com/tech/20261112/dd2764d554514334b3ca88d49013414a/c.html)
-- [3.3 智能工业化与生产力革命](/02-society/production)
-- [4.7 表达、影响力与组织能力](/03-action/leadership)
+- [2.2 智能工业化与生产力革命](/02-society/production)
+- [3.3 表达、影响力与组织能力](/03-action/leadership)
 
 *编写说明：大会报道用于提供案例背景；架构图、风险清单和未来命题属于《AI时代指南》的分析性整理。*

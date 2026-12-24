@@ -1,4 +1,4 @@
-# 3.3 智能工业化与生产力革命
+# 2.2 智能工业化与生产力革命
 
 > [旧站原文](https://github.com/LMKLJH/AI-Era-Guide/blob/af0e7c339637b69008c6458331ae6441cedde9d3/docs/02-society/production.md)
 

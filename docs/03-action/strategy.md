@@ -1,4 +1,4 @@
-# 4.3 个人战略与竞争位置
+# 3.1 个人战略与竞争位置
 
 > [先行理论 · 走在人群前面，一定是对的](https://lmkljh.github.io/AI-Era-Guide/guide-texts/pioneer.html)
 >

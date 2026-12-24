@@ -1,4 +1,4 @@
-# 2.5 AI 驱动的学习与科学研究
+# 1.3 AI 驱动的学习与科学研究
 
 > [用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html) · 第11章
 

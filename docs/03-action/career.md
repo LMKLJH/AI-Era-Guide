@@ -1,4 +1,4 @@
-# 4.5 职业选择与事业发展
+# 3.2 职业选择与事业发展
 
 > [旧站原文](https://github.com/LMKLJH/AI-Era-Guide/blob/af0e7c339637b69008c6458331ae6441cedde9d3/docs/03-action/career.md)
 

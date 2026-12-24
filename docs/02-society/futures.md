@@ -1,4 +1,4 @@
-# 3.12 未来社会形态与文明演化
+# 2.7 未来社会形态与文明演化
 
 > [AI时代制度演化与未来社会图谱 · 原图解](https://lmkljh.github.io/AI-Era-Guide/guide-texts/future-society-v2.html)
 

@@ -1,6 +1,6 @@
 # AI到底有没有创造性？
 
-[1.4 AI 能力边界与未来预测](/01-ai/forecast) · 专题原文
+[1.2 AI 能力边界与未来预测](/01-ai/forecast) · 专题原文
 
 > [AI到底有没有创造性？](/guide-texts/creativity.txt)
 

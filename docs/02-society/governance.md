@@ -1,4 +1,4 @@
-# 3.8 政治制度、权力与社会治理
+# 2.6 政治制度、权力与社会治理
 
 > [AI时代制度演化与未来社会图谱 · 原图解](https://lmkljh.github.io/AI-Era-Guide/guide-texts/future-society-v2.html)
 

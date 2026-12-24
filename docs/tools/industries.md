@@ -1,4 +1,4 @@
-# 2.6 AI 驱动的行业实践
+# 1.3 AI 驱动的行业实践
 
 > [旧站原文](https://github.com/LMKLJH/AI-Era-Guide/blob/af0e7c339637b69008c6458331ae6441cedde9d3/docs/tools/industries.md)
 

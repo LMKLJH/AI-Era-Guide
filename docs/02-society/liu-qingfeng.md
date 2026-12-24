@@ -252,7 +252,7 @@ $$
 - [搜狐科技采访节选](https://www.sohu.com/a/1091677160_115565)与[“刘庆峰之问”的评论用例](https://m1.hswh.org.cn/wzzx/llyd/jj/2026-12-23/101256.html)分别用于核对发言和名称。评论作者的制度主张不归于受访者。
 - [任务替代与新任务](https://www.nber.org/papers/w25684) · [全球职业暴露研究](https://www.ilo.org/publications/generative-ai-and-jobs-2025-update) · [中国居民收入与支出](https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962321.html)
 - [阿拉斯加社会分红](https://www.nber.org/papers/w24312) · [美国两州保障收入实验](https://www.nber.org/papers/w32719) · [IMF 财政政策研究](https://www.elibrary.imf.org/view/journals/006/2024/002/article-A001-en.xml)
-- [3.7 经济循环与财富分配](/02-society/distribution) · [开放研究问题集](/04-research/distribution-questions) · [未来社会图谱](https://lmkljh.github.io/AI-Era-Guide/guide-texts/future-society-v2.html) · [参与讨论](/participate)
+- [2.4 经济循环与财富分配](/02-society/distribution) · [开放研究问题集](/04-research/distribution-questions) · [未来社会图谱](https://lmkljh.github.io/AI-Era-Guide/guide-texts/future-society-v2.html) · [参与讨论](/participate)
 
 <script setup>
 import {ref,computed} from 'vue'

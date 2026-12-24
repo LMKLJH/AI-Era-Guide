@@ -1,4 +1,4 @@
-# 4.4 学习、能力建设与个人进化
+# 3.2 学习、能力建设与个人进化
 
 > [用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html) · 第3章
 

@@ -1,4 +1,4 @@
-# 4.8 人际关系与情感需求
+# 3.4 人际关系与情感需求
 
 > [旧站原文](https://github.com/LMKLJH/AI-Era-Guide/blob/af0e7c339637b69008c6458331ae6441cedde9d3/docs/03-action/relationships.md)
 

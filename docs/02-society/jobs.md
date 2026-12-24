@@ -1,4 +1,4 @@
-# 3.5 劳动、职业与人才体系变革
+# 2.3 劳动、职业与人才体系变革
 
 > [工时过渡理论 · 以工时过渡代替裁员过渡](https://lmkljh.github.io/AI-Era-Guide/guide-texts/worktime.html)
 >

@@ -1,4 +1,4 @@
-# 4.9 精神力量与内心秩序
+# 3.4 精神力量与内心秩序
 
 > [用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html) · 第10章
 

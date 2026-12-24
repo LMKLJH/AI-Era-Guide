@@ -2,7 +2,7 @@
 import TailBudget from './TailBudget.vue'
 </script>
 
-# 2.7 长尾需求与一人公司
+# 3.3 长尾需求与一人公司
 
 <div class="tail-lead"><small>AI 时代指南　 /　 商业与个人战略</small><strong>过去养不活一家公司的需求，未来可能养得活一个超级个体。</strong></div>
 

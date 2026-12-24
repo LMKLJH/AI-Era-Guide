@@ -1,4 +1,4 @@
-# 3.9 竞争演化与人类的被迫进化
+# 2.5 竞争演化与人类的被迫进化
 
 > [竞争规律与人类的被迫进化](https://github.com/LMKLJH/AI-Era-Guide/blob/main/articles/library/competitive-pressure.md)
 

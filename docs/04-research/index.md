@@ -6,7 +6,7 @@
 
 [熊辉报告原始整理稿](/04-research/xiong-hui-source) → [连接、吸引、共生与创新引力场](/04-research/xiong-hui-report) → [教育改革专题](/04-research/education-notes)
 
-第一份供核对报告，第二份是重点解读，第三份结合多份材料提出教学问题。可对照 [3.6](/02-society/education) 检查哪些主张能通过课堂实验验证。
+第一份供核对报告，第二份是重点解读，第三份结合多份材料提出教学问题。可对照 [2.3](/02-society/education) 检查哪些主张能通过课堂实验验证。
 
 [教育与创业讨论转写](/04-research/discussion-source) 与[讨论摘要](/04-research/discussion-summary)记录同一场交流。找一个原话中的限制条件，再看看摘要有没有保留它。
 
@@ -40,11 +40,11 @@
 
 ## AGI 极端风险 PPT {#agi}
 
-[PPT原件](https://github.com/LMKLJH/AI-Era-Guide/blob/main/ppt/AGI极端风险·个人终极认知与生存预案体系.pptx) · [4.10 AGI 极端风险与个人生存预案](/03-action/risk)
+[PPT原件](https://github.com/LMKLJH/AI-Era-Guide/blob/main/ppt/AGI极端风险·个人终极认知与生存预案体系.pptx) · [3.1 AGI 极端风险与个人生存预案](/03-action/risk)
 
 ## 可拓展监督 PPT {#supervision}
 
-[PPT原件](https://github.com/LMKLJH/AI-Era-Guide/blob/main/ppt/可拓展监督：当AI比人聪明时，人类如何不被它的谎言骗过.pptx)。采用监督结构作为讨论入口。示意数字不作为实测数据，缺少出处的定理暂不引用；具体问题见[1.5 AI 意识、安全与目标对齐](/01-ai/alignment)。
+[PPT原件](https://github.com/LMKLJH/AI-Era-Guide/blob/main/ppt/可拓展监督：当AI比人聪明时，人类如何不被它的谎言骗过.pptx)。采用监督结构作为讨论入口。示意数字不作为实测数据，缺少出处的定理暂不引用；具体问题见[2.6 AI 意识、安全与目标对齐](/01-ai/alignment)。
 
 ## 思想阅读库（交互式附录） {#reading-library}
 

@@ -1,4 +1,4 @@
-# 4.1 思想解放与认知重建
+# 序篇 思想解放与认知重建
 
 > [AI时代的两大认知误区与两种傲慢](/guide-texts/cognitive-biases.txt)
 

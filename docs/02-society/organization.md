@@ -1,4 +1,4 @@
-# 3.4 生产关系与社会组织重构
+# 2.2 生产关系与社会组织重构
 
 > [专题 · 先行理论与智能经济闭环（完整互动图解）](https://lmkljh.github.io/AI-Era-Guide/guide-texts/ai-native-economy.html)
 
