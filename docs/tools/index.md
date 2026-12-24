@@ -4,9 +4,11 @@ comments: false
 
 <div class="section-banner section-banner--tools">
 
-# 第 2 部分　落地实践 · AI 应用
+# 第一篇延伸　AI 使用与实践
 
 </div>
+
+[返回第一篇 · 使用与实践](/01-ai/#practice)　以下沿用原稿编号。
 
 ## [2.1 AI 工具与能力评估](/tools/agents)
 

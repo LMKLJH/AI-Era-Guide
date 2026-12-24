@@ -4,52 +4,60 @@ comments: false
 
 <div class="section-banner section-banner--action">
 
-# 第 4 部分　个体应对 · 生存指南
+# 第三篇　行动指南
 
 </div>
 
-## [4.1 思想解放与认知重建](/03-action/principles) {#principles}
+从自己所处的位置出发，选一件值得尝试的事，事先想清楚什么结果会让你改变判断。
 
-[AI时代的两大认知误区与两种傲慢](/guide-texts/cognitive-biases.txt)
+### [回到序篇 · 思想解放与认知重建](/prologue) {#principles}
 
-## [4.2 人性、自我认识与人生目标](/03-action/self)
+## 3.1 个人战略与先行理论 {#strategy}
 
-[思想纲领 V1.1，第 5 页](/04-research/#principles)
+哪些机会值得先试，哪些风险需要先防？
 
-## [4.3 个人战略与竞争位置](/03-action/strategy)
+- [个人战略与竞争位置](/03-action/strategy)
+- [先行理论 · 完整图解](https://lmkljh.github.io/AI-Era-Guide/guide-texts/pioneer.html)
+- [用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html)
+- [AGI 极端风险与个人生存预案](/03-action/risk)
+- [行动规划与实践反馈](/03-action/planning)
+- [AGI 极端风险 · 原始资料](/04-research/#agi)
 
-[先行理论 · 走在人群前面，一定是对的](https://lmkljh.github.io/AI-Era-Guide/guide-texts/pioneer.html)
+## 3.2 学习、科研与职业选择 {#study}
 
-[专题 · 先行理论与智能经济闭环（完整互动图解）](https://lmkljh.github.io/AI-Era-Guide/guide-texts/ai-native-economy.html)
+当任务变化快于培养周期，如何判断一项投入值不值得？
 
-## [4.4 学习、能力建设与个人进化](/03-action/learning)
+- [学习、能力建设与个人进化](/03-action/learning)
+- [职业选择与事业发展](/03-action/career)
+- [数学与文明的讨论](/04-research/math-civilization-2026-11-23)
+- [教育与科研交互专题](https://lmkljh.github.io/AI-Era-Guide/research-education-futures/index.html)
 
-[用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html) · 第3章
+## 3.3 现实实践与经济独立 {#business}
 
-## [4.5 职业选择与事业发展](/03-action/career)
+从找到需求到第一次付费，顾客为什么愿意找你？
 
-[旧站原文](https://github.com/LMKLJH/AI-Era-Guide/blob/af0e7c339637b69008c6458331ae6441cedde9d3/docs/03-action/career.md)
+- [长尾需求与一人公司](/tools/personal-ip)
+- [长尾需求与超级个体 · 完整图解](https://lmkljh.github.io/AI-Era-Guide/guide-texts/long-tail.html)
+- [客户自己也能用 AI，为什么还要找我？](/tools/ai-business-notes)
+- [财富积累与资源配置](/03-action/wealth)
+- [表达、影响力与组织能力](/03-action/leadership)
 
-## [4.6 财富积累与资源配置](/03-action/wealth)
+## 3.4 人生、健康与内心秩序 {#life}
 
-[思想纲领 V1.1，第 9 页](/04-research/#principles)
+如果能多出一天自由时间，你想把它留给谁，拿来做什么？
 
-## [4.7 表达、影响力与组织能力](/03-action/leadership)
+- [人性、自我认识与人生目标](/03-action/self)
+- [人际关系与情感需求](/03-action/relationships)
+- [精神力量与内心秩序](/03-action/resilience)
 
-[用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html) · 第7章、第8章、第9章
+::: details 早期版本
+[职业选择 · 旧站原文](https://github.com/LMKLJH/AI-Era-Guide/blob/af0e7c339637b69008c6458331ae6441cedde9d3/docs/03-action/career.md)
 
-## [4.8 人际关系与情感需求](/03-action/relationships)
+[人际关系 · 旧站原文](https://github.com/LMKLJH/AI-Era-Guide/blob/af0e7c339637b69008c6458331ae6441cedde9d3/docs/03-action/relationships.md)
 
-[旧站原文](https://github.com/LMKLJH/AI-Era-Guide/blob/af0e7c339637b69008c6458331ae6441cedde9d3/docs/03-action/relationships.md)
+[行动规划 · 旧站原文](https://github.com/LMKLJH/AI-Era-Guide/blob/af0e7c339637b69008c6458331ae6441cedde9d3/docs/03-action/planning.md)
+:::
 
-## [4.9 精神力量与内心秩序](/03-action/resilience)
+---
 
-[用《毛选》的思想论 AI 时代应有的态度与战略](https://lmkljh.github.io/AI-Era-Guide/guide-texts/strategy.html) · 第10章
-
-## [4.10 AGI 极端风险与个人生存预案](/03-action/risk)
-
-[AGI极端风险·个人终极认知与生存预案体系](/04-research/#agi) · 据原 PPT 整理
-
-## [4.11 行动规划与实践反馈](/03-action/planning)
-
-[旧站原文](https://github.com/LMKLJH/AI-Era-Guide/blob/af0e7c339637b69008c6458331ae6441cedde9d3/docs/03-action/planning.md)
+[全书目录](/contents)　→　[附录 · 资料与研究](/library/)
