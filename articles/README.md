@@ -6,6 +6,7 @@
 
 | 章节 | 文章与版本 | 阅读线索 |
 | --- | --- | --- |
+| [2.1 社会变革总论](../docs/02-society/index.md#overview) | [AI冲击旧秩序，新秩序在哪里？人类社会必须跨越的四道关卡](../docs/02-society/four-stages-2026-12-27.md) | 2026-12-27 公众号原创全文，先行、工时过渡与四阶段理论 |
 | [序篇 思想解放](../docs/03-action/principles.md) | [AI时代的两大认知误区与两种傲慢](cognitive-biases.txt) | 从近 800 条评论谈 AI 科普与创造力 |
 | [2.1 需求与稀缺性](../docs/02-society/value.md) | 假如AI和机器人使得生产力极大提高，竞争就会消失吗？ [全文](competition.txt) · [精简版](competition-short.txt) | 哪些竞争会因增产而缓解？ |
 | [2.7 制度演化](../docs/02-society/futures.md) | [AI时代的制度演化与政治可行性](institutions.html) | 六种制度情景和改革阻力 |

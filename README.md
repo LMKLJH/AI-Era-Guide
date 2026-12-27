@@ -30,6 +30,7 @@
 
 ### 社会推演 · 时代变革
 
+- [2.1 公众号原创 · AI冲击旧秩序，新秩序在哪里？人类社会必须跨越的四道关卡](docs/02-society/four-stages-2026-12-27.md)
 - [2.1 人性、需求与资源稀缺性](docs/02-society/value.md)
 - [2.1 人类文明的底层结构与演化规律](docs/02-society/civilization.md)
 - [2.2 智能工业化与生产力革命](docs/02-society/production.md)

@@ -14,6 +14,7 @@ comments: false
 
 四条矛盾同时存在。什么时候主次会变，哪些因素会打断原来的路径？
 
+- [AI冲击旧秩序，新秩序在哪里？人类社会必须跨越的四道关卡 · 公众号原创全文](/02-society/four-stages-2026-12-27)
 - [四阶段演化图与社会群体的立场变化](/02-society/social-contradictions)
 - [人类文明的底层结构与演化规律](/02-society/civilization)
 - [人性、需求与资源稀缺性](/02-society/value)

@@ -26,6 +26,10 @@
 
 [当智能不再稀缺](/04-research/math-civilization-2026-11-23) · [科研与教育制度的未来推演](https://lmkljh.github.io/AI-Era-Guide/research-education-futures/index.html) · [教育科研专题](/02-society/education)
 
+## 社会变革四阶段与思想历程
+
+- [AI冲击旧秩序，新秩序在哪里？人类社会必须跨越的四道关卡](/02-society/four-stages-2026-12-27)　公众号原创全文，记录从数学研究冲击到四阶段理论的思考历程。
+
 ## 公众号篇目索引
 
 以下按两组已收录篇目整理。部分题名缩写。站内列出同题版本或关联讨论，未逐字比对微信终稿。
@@ -39,5 +43,6 @@
 | 2026-12-15 | 生产力提高，竞争会消失吗 | [2.1 稀缺性](/02-society/value) |
 | 2026-12-15 | 生产力提高会让我们进入共产主义社会吗 | [2.7 制度演化](/02-society/futures) |
 | 2026-12-16 | AI 究竟有没有意识 | [2.6 AI 意识、安全与目标对齐](/01-ai/alignment) |
+| 2026-12-27 | AI冲击旧秩序，新秩序在哪里？人类社会必须跨越的四道关卡 | [公众号全文](/02-society/four-stages-2026-12-27) |
 
 [GitHub 文章原件与参考文库](https://github.com/LMKLJH/AI-Era-Guide/tree/main/articles)

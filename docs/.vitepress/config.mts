@@ -243,6 +243,10 @@ export default defineConfig({
             "link": "/02-society/#overview"
           },
           {
+            "text": "AI冲击旧秩序：四道关卡 · 公众号原文",
+            "link": "/02-society/four-stages-2026-12-27"
+          },
+          {
             "text": "四阶段演化图与社会群体的立场变化",
             "link": "/02-society/social-contradictions"
           },

@@ -20,6 +20,8 @@
 
 ## 生产力与分配 {#income}
 
+- [AI冲击旧秩序，新秩序在哪里？人类社会必须跨越的四道关卡](/02-society/four-stages-2026-12-27)
+
 - [2.1 人性、需求与资源稀缺性](/02-society/value)
 
 - [2.2 智能工业化与生产力革命](/02-society/production)

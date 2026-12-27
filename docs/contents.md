@@ -17,6 +17,7 @@
 ## [第二篇　社会变革](/02-society/)
 
 - [2.1 总论 · 主要矛盾的动态演化](/02-society/#overview)
+  - [公众号原创 · AI冲击旧秩序，人类社会的四道关卡](/02-society/four-stages-2026-12-27)
 - [2.2 生产力与生产体系的重构](/02-society/#production)
 - [2.3 劳动、就业与工时分配](/02-society/#labor)
 - [2.4 生产关系与经济分配制度](/02-society/#distribution)
