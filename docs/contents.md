@@ -25,6 +25,7 @@
 - [2.4 生产关系与经济分配制度](/02-society/#distribution)
 - [2.5 人的解放与全面发展](/02-society/#freedom)
 - [2.6 智能垄断、安全与人类控制权](/02-society/#control)
+  - [专题 · 把第二强的 AI 卖给全世界，用最强的 AI 和客户竞争？](/02-society/internal-models)
 - [2.7 未来社会的不同演化路径](/02-society/#futures)
 
 ## [第三篇　行动指南](/03-action/)
