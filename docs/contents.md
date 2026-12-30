@@ -22,6 +22,7 @@
 - [2.3 劳动、就业与工时分配](/02-society/#labor)
   - [专题 · AI 越强，为什么越要培养大量的数学家、程序员和科研人员？](/02-society/education#human-review)
   - [当知识的生产速度超过人类的理解速度](/02-society/cognition)
+  - [假如 AI 什么都知道了，人为什么还要学习？](/02-society/why-learn)
 - [2.4 生产关系与经济分配制度](/02-society/#distribution)
 - [2.5 人的解放与全面发展](/02-society/#freedom)
 - [2.6 智能垄断、安全与人类控制权](/02-society/#control)
