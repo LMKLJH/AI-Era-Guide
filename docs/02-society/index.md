@@ -38,6 +38,7 @@ comments: false
 - [教育、科研与学术体系变革](/02-society/education)
   - [专题 · AI 越强，为什么越要培养大量的数学家、程序员和科研人员？](/02-society/education#human-review)
   - [当知识的生产速度超过人类的理解速度](/02-society/cognition)
+- [假如 AI 什么都知道了，人为什么还要学习？](/02-society/why-learn)
 - [教育与科研制度 · 原始笔记](/04-research/education-notes)
 - [工时案例](/04-research/jingpai-worktime-2026)
 
