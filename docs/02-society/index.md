@@ -65,6 +65,7 @@ comments: false
 
 - [政治制度、权力与社会治理](/02-society/governance)
 - [专题 · 把第二强的 AI 卖给全世界，用最强的 AI 和客户竞争？](/02-society/internal-models)
+- [专题 · 如果美国用最强的 AI 研发下一代 AI，中国还能追上吗？](/02-society/ai-lead)
 - [AI 意识、安全与目标对齐](/01-ai/alignment)　从主观体验讲到工具性趋同、监督缺口和利益冲突。机器即使完全听从控制者，人类社会仍然要解决谁来约束控制者的问题。
 - [意识与风险](/01-ai/consciousness)
 - [AI 的不可能三角 · 交互实验](/02-society/ai-trilemma)
