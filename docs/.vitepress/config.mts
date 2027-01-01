@@ -267,6 +267,14 @@ export default defineConfig({
               {
                 "text": "12 · 改革如何为下一次积蓄力量",
                 "link": "/02-society/reform-dynamics/12-reform-feedback"
+              },
+              {
+                "text": "24 · 从工时过渡到生产能力平民化",
+                "link": "/02-society/reform-dynamics/24-production"
+              },
+              {
+                "text": "专题 24 · 论文与现实案例",
+                "link": "/02-society/reform-dynamics/24-evidence"
               }
             ]
           },

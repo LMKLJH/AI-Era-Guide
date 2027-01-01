@@ -18,6 +18,7 @@
 
 - [2.1 总论 · 主要矛盾的动态演化](/02-society/#overview)
   - [公众号原创 · AI冲击旧秩序，人类社会的四道关卡](/02-society/four-stages-2026-12-27)
+  - [专题 24 · 从工时过渡到生产能力平民化](/02-society/reform-dynamics/24-production)
 - [2.2 生产力与生产体系的重构](/02-society/#production)
 - [2.3 劳动、就业与工时分配](/02-society/#labor)
   - [专题 · AI 越强，为什么越要培养大量的数学家、程序员和科研人员？](/02-society/education#human-review)
