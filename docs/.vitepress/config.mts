@@ -243,12 +243,32 @@ export default defineConfig({
             "link": "/02-society/#overview"
           },
           {
-            "text": "AI冲击旧秩序：四道关卡 · 公众号原文",
-            "link": "/02-society/four-stages-2026-12-27"
+            "text": "四阶段理论",
+            "collapsed": false,
+            "items": [
+              {
+                "text": "AI冲击旧秩序：四道关卡 · 公众号原文",
+                "link": "/02-society/four-stages-2026-12-27"
+              },
+              {
+                "text": "四阶段演化图与社会群体的立场变化",
+                "link": "/02-society/social-contradictions"
+              }
+            ]
           },
           {
-            "text": "四阶段演化图与社会群体的立场变化",
-            "link": "/02-society/social-contradictions"
+            "text": "社会变革动力理论",
+            "collapsed": false,
+            "items": [
+              {
+                "text": "24 个开放问题",
+                "link": "/02-society/reform-dynamics/"
+              },
+              {
+                "text": "12 · 改革如何为下一次积蓄力量",
+                "link": "/02-society/reform-dynamics/12-reform-feedback"
+              }
+            ]
           },
           {
             "text": "人类文明的底层结构与演化规律",

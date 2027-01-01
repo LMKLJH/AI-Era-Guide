@@ -16,6 +16,8 @@ comments: false
 
 - [AI冲击旧秩序，新秩序在哪里？人类社会必须跨越的四道关卡 · 公众号原创全文](/02-society/four-stages-2026-12-27)
 - [四阶段演化图与社会群体的立场变化](/02-society/social-contradictions)
+- [社会变革动力理论 · 24 个开放问题](/02-society/reform-dynamics/)
+  - [专题 12 · 改革如何为下一次积蓄力量](/02-society/reform-dynamics/12-reform-feedback)
 - [人类文明的底层结构与演化规律](/02-society/civilization)
 - [人性、需求与资源稀缺性](/02-society/value)
 - [生产力提高后，竞争会消失吗？](/guide-texts/competition.txt)
