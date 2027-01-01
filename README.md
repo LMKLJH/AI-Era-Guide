@@ -66,6 +66,8 @@
 
 ## 资料与维护
 
+- [《A Logic Named Joe》：智能基础设施的早期思想实验](docs/04-research/logic-named-joe.md)
+
 [五库导览](docs/library/index.md) · [思想阅读](docs/library/reading.md) · [文章](docs/library/essays.md) · [原始资料](docs/04-research/index.md) · [研究日志](docs/library/log.md)
 
 使用 Node.js 20 或以上版本，在根目录执行 `npm install` 和 `npm run docs:dev`。构建执行 `npm run docs:build`，预览执行 `npm run docs:preview`。部署工作流另行编译组织案例的 PDF 并配置讨论区。
